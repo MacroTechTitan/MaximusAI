@@ -19,12 +19,24 @@ default** — Maximus core stays generic; you opt into packs.
   exactly why it lives in a pack rather than in `skills/`. See non-negotiable #2
   in [`CLAUDE.md`](../../CLAUDE.md).
 
+- **maximus-mcp-stateless-migration** — move an MCP server to the 2026-07-28
+  stateless protocol revision without breaking legacy clients: `server/discover`,
+  per-request metadata, explicit state handles instead of sessions, MRTR instead
+  of server-initiated requests, cache fields, header and error-code changes, a
+  dual-era rollout, and a two-era regression matrix. Includes a tested scanner
+  for legacy surfaces (`examples/find_legacy_surfaces.py`).
+
+  In a pack rather than core because it serves one migration window. Review it
+  for retirement by 2027-07-28: once the deprecated features' twelve-month floor
+  has passed and legacy clients are gone, remove it by PR.
+
 ## Enable
 
 Link the skills you want into your workspace:
 
 ```bash
 ln -sfn "$(pwd)/packs/devops/skills/mtt-claude-cursor" "$HOME/.openclaw/workspace/skills/mtt-claude-cursor"
+ln -sfn "$(pwd)/packs/devops/skills/maximus-mcp-stateless-migration" "$HOME/.openclaw/workspace/skills/maximus-mcp-stateless-migration"
 ```
 
 To add a new skill to this pack, create
