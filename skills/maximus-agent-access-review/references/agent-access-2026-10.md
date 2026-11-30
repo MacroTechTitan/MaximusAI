@@ -1,6 +1,6 @@
 # Agent access — figures and sources (pulled 2026-10-07, re-checked 2026-11-30)
 
-Re-checked 2026-11-30: every URL loads, and the four Delinea figures match the Help Net Security article word for word.
+Re-checked 2026-11-30: every URL loads, and the Delinea figures match the Help Net Security article.
 
 Vendor surveys; treat as directional, and note each vendor sells a product in this space.
 
