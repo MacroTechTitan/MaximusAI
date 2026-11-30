@@ -18,8 +18,8 @@ Give the team that runs an MCP server a repeatable self-audit: what an anonymous
 |---|---|
 | Auditing an MCP server you publish or host | this skill |
 | Vetting third-party packages and servers before an agent installs them | maximus-agent-dependency-vetting (incubator) |
-| What credentials your agents hold | maximus-agent-access-review (incubator) |
-| Moving a server to the stateless protocol revision | maximus-mcp-stateless-migration (incubator) |
+| What credentials your agents hold | maximus-agent-access-review (core) |
+| Moving a server to the stateless protocol revision | maximus-mcp-stateless-migration (Dev Workflow pack) |
 | Designing write tools that pick the right record | maximus-agent-safe-write-tools (incubator) |
 
 ## Core workflow

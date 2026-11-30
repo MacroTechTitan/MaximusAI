@@ -18,7 +18,7 @@ Two sides of one protocol. Agent operators: sign requests with Web Bot Auth so s
 |---|---|
 | Agent request signing, key directory, agent-traffic verification and policy | this skill |
 | robots.txt and crawler access for LLM training and search bots | maximus-geo-optimization |
-| Credentials and grants the agent itself holds | maximus-agent-access-review (incubator) |
+| Credentials and grants the agent itself holds | maximus-agent-access-review (core) |
 | Containing what a coding agent can reach | maximus-coding-agent-sandbox (incubator) |
 | Prompt-injection defense for content the agent reads | maximus-ai-safety-governance |
 

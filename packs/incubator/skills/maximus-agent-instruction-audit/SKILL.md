@@ -19,7 +19,7 @@ Know exactly which instruction files and settings will shape an agent session, k
 | Which instruction files load, whether they are trustworthy, and config drift | this skill |
 | OS-level containment of the agent runtime | maximus-coding-agent-sandbox (incubator) |
 | Vetting packages an agent wants to install | maximus-agent-dependency-vetting (incubator) |
-| Credentials the agent holds and how to revoke them | maximus-agent-access-review (incubator) |
+| Credentials the agent holds and how to revoke them | maximus-agent-access-review (core) |
 | Prompt-injection defense inside an AI product | maximus-ai-safety-governance |
 
 ## Core workflow

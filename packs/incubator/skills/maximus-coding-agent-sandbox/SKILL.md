@@ -17,7 +17,7 @@ Run coding agents with fewer prompts or fully unattended without handing them yo
 | Need | Use |
 |---|---|
 | OS-level containment for a coding agent's runtime | this skill |
-| Inventory and right-size agent credentials and grants | maximus-agent-access-review (incubator) |
+| Inventory and right-size agent credentials and grants | maximus-agent-access-review (core) |
 | Prompt-injection defense and output filtering in an AI product | maximus-ai-safety-governance |
 | Agent design: tools, loop, memory | maximus-agent-design |
 | CI/CD secrets and deploy pipelines | maximus-devops-ship |

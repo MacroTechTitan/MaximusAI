@@ -19,7 +19,7 @@ Contain an agent incident fast, establish what the agent actually did from evide
 | An agent did something harmful or unexpected, now or in the past | this skill |
 | A service is down or a bug is causing errors, no agent involved | maximus-debug-incident |
 | Preventing agents from weakening monitors and alerts | maximus-agent-oversight-integrity (incubator) |
-| Reviewing which credentials and tools an agent holds, before anything goes wrong | maximus-agent-access-review (incubator) |
+| Reviewing which credentials and tools an agent holds, before anything goes wrong | maximus-agent-access-review (core) |
 | Containing what an agent can reach in the first place | maximus-coding-agent-sandbox (incubator) |
 
 ## Core workflow
