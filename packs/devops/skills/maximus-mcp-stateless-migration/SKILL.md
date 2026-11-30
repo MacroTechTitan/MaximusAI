@@ -1,7 +1,7 @@
 ---
 name: maximus-mcp-stateless-migration
-description: "Migrate an MCP server to the 2026-07-28 stateless spec: server/discover, per-request _meta, no sessions, explicit state handles, MRTR instead of elicitation, cache fields, new headers and error codes, dual-era rollout and two-era regression tests. Use for 'MCP stateless', 'migrate MCP server', 'MCP 2026-07-28', 'Mcp-Session-Id removed'."
-metadata: {"openclaw": {"emoji": "🔌", "pillar": "ai-engineering", "source": "maximus-scout"}}
+description: "Migrate an MCP server to the 2026-07-28 stateless spec: no sessions, explicit state handles, MRTR instead of elicitation, cache fields, new headers and error codes, dual-era rollout, two-era tests. Use for 'MCP stateless', 'migrate MCP server', 'MCP 2026-07-28', 'Mcp-Session-Id removed'."
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus"}}'
 ---
 
 # Maximus — MCP Stateless Migration
@@ -20,7 +20,7 @@ Take an existing MCP server (official SDK or hand-rolled) to the 2026-07-28 prot
 | Design an agent's tool set, loop, and memory | maximus-agent-design |
 | General test strategy and eval tiers | maximus-eval-and-test |
 | CI/CD, canary, rollback for the deployed server | maximus-devops-ship |
-| Scope and revoke what the agent's credentials can reach | maximus-agent-access-review (incubator) |
+| Scope and revoke what the agent's credentials can reach | maximus-agent-access-review |
 
 ## Core workflow
 

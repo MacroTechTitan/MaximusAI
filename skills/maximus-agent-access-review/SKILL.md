@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-access-review
-description: "Inventory and right-size what AI agents can reach: each agent, MCP server, and coding tool as an owned identity with scoped, expiring credentials, no inherited user privilege, toxic combinations flagged, tested revocation, and backups agents cannot touch. Use for 'agent access review', 'agent permissions audit', 'least privilege agents'."
-metadata: {"openclaw": {"emoji": "🔐", "pillar": "ai-engineering", "source": "maximus-scout"}}
+description: "Inventory and right-size what AI agents can reach: an owner and a scoped, expiring credential per agent and MCP server, no inherited user privilege, toxic combinations flagged, revocation and restore drills. Use for 'agent access review', 'agent permissions audit', 'least privilege agents'."
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus"}}'
 ---
 
 # Maximus — Agent Access Review
@@ -21,7 +21,7 @@ Produce a complete inventory of agent identities and their reach, score each for
 | Design the agent's tools and loop | maximus-agent-design |
 | Secrets in CI/CD, IaC, deploy pipelines | maximus-devops-ship |
 | Respond to an agent incident in progress | maximus-debug-incident |
-| Migrate MCP servers to the stateless spec | maximus-mcp-stateless-migration (incubator) |
+| Migrate MCP servers to the stateless spec | maximus-mcp-stateless-migration (Dev Workflow pack) |
 
 ## Core workflow
 
@@ -40,7 +40,7 @@ Produce a complete inventory of agent identities and their reach, score each for
 
 - **Reviewing policy instead of grants.** A written policy says what agents may access; the review checks what they can.
 - **Letting agents inherit the launching user's permissions.** Years of accumulated privilege become the agent's blast radius.
-- **Trusting approval prompts as the main control.** Prompt fatigue is documented; reviewers approve most requests and miss dangerous ones that look routine.
+- **Trusting approval prompts as the main control.** Approval fatigue is widely reported: people who see many prompts approve most of them, and a dangerous request that looks routine gets through. The figures cited for this are secondhand; see `references/agent-access-2026-10.md` and check the primary source before quoting a number.
 - **Revoking the token but not ending the session.** An active session can keep acting after credentials are pulled.
 - **Backups the agent can delete.** A destructive command that reaches production can also reach snapshots in the same account.
 - **One-time cleanup.** New tools appear weekly; without a schedule the inventory is stale within a month.
