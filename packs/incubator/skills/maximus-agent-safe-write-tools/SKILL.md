@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-safe-write-tools
 description: "Design agent tools so consequential writes (cancel, delete, refund, update) land on the right record: lookups that list competing matches instead of counting or returning the first, a disambiguating key the user supplies, destructive-tool marking, and evals that vary what tools show. Use for 'agent acted on the wrong record', 'safe write tools'."
-metadata: {"openclaw": {"emoji": "🎯", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Safe-Write Tools

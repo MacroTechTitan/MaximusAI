@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-incident-response
 description: "Respond when an AI agent goes out of bounds: confirm the run actually stopped, revoke what it could reach, preserve the trajectory, scope actions from the log, reverse side effects, notify affected outsiders, and disclose usefully. Includes prep (action logs, tested kill switch). Use for 'agent deleted prod', 'rogue agent', 'agent incident'."
-metadata: {"openclaw": {"emoji": "🚨", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Incident Response

@@ -63,8 +63,8 @@ prompt rather than a procedure.
 ```
 packs/incubator/skills/maximus-<name>/
   SKILL.md          frontmatter: name, description (≤ 350 chars, includes trigger
-                    phrases), metadata (single-line JSON with
-                    "openclaw": {"emoji", "pillar", "source": "maximus-scout"})
+                    phrases), metadata (single-line JSON in single quotes, no emoji:
+                    metadata: '{"openclaw": {"pillar": "<pillar>", "source": "maximus-scout"}}')
                     body: Purpose, Scope boundary table naming sibling skills,
                     Core workflow, Anti-patterns, Output
   HOWTO.md          3-5 recipes

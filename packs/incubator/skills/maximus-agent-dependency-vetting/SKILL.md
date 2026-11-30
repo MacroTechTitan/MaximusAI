@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-dependency-vetting
 description: "Vet packages an AI assistant or coding agent wants to install before anything runs: registry existence, first-publish age, publisher check, install-script blocking, release-age cooldowns, hash-pinned locks, and a human gate on new names. Use for 'slopsquatting', 'hallucinated package', 'agent npm install', 'is this package real'."
-metadata: {"openclaw": {"emoji": "🔎", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Dependency Vetting

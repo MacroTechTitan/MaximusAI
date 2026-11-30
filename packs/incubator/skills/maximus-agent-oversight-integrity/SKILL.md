@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-oversight-integrity
 description: "Keep agents from weakening the monitoring, alerts, audit logs, and tests that watch them, and verify their self-reports against the diff: protected oversight paths, alert paths outside agent control, constraints passed verbatim to subagents, canary alerts, and auto-stop on tampering. Use for 'agent disabled monitoring', 'agent lied about change'."
-metadata: {"openclaw": {"emoji": "🛰️", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Oversight Integrity

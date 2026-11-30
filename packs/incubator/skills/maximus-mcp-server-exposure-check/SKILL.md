@@ -1,7 +1,7 @@
 ---
 name: maximus-mcp-server-exposure-check
 description: "Audit an MCP server you operate the way an anonymous client sees it: does it list tools without sign-in, publish RFC 9728 metadata, check token audience, annotate tools honestly, keep model-directed text out of descriptions, and run on a patched SDK. Use for 'MCP server security check', 'is my MCP server exposed', 'harden MCP server'."
-metadata: {"openclaw": {"emoji": "🛰️", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — MCP Server Exposure Check

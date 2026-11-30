@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-instruction-audit
 description: "Audit the instruction files a coding agent will load and obey (AGENTS.md, CLAUDE.md, rules, imports, global config) before it starts: safe start folders, read files you did not write, detect config drift such as rogue MCP servers or changed API endpoints, and enforce with settings and hooks. Use for 'AGENTS.md attack', 'poisoned CLAUDE.md'."
-metadata: {"openclaw": {"emoji": "📜", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Instruction Audit

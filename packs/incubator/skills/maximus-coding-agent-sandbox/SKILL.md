@@ -1,7 +1,7 @@
 ---
 name: maximus-coding-agent-sandbox
 description: "Contain coding agents (Claude Code, Codex, OpenClaw, others) with an OS-enforced boundary: pick the layer per risk, strict sandbox mode, secret read denies, narrow egress allowlist, protect auto-executed paths, wrap MCP servers and hooks, and prove it with probes. Use for 'sandbox coding agent', 'YOLO mode safely', 'agent egress allowlist'."
-metadata: {"openclaw": {"emoji": "📦", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Coding Agent Sandbox

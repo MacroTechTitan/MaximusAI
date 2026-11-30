@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-web-identity
 description: "Make browsing and API agents identifiable to the sites they visit, and let sites set policy for them: Web Bot Auth request signing, key directory, honest user agent, sanctioned channels over credential-driven automation, verification with IP fallback, and no block evasion. Use for 'web bot auth', 'agent blocked by site', 'verify AI agent traffic'."
-metadata: {"openclaw": {"emoji": "🪪", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Web Identity
