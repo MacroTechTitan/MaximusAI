@@ -1,4 +1,4 @@
-# maximus-agent-access-review (incubator)
+# maximus-agent-access-review
 
 A repeatable review of what AI agents, coding tools, and MCP servers can reach: inventory with owners, capability and toxic-combination flags, risk ranking, right-sizing, tested revocation, traceability, and a recovery copy outside agent reach.
 
@@ -8,4 +8,4 @@ A repeatable review of what AI agents, coding tools, and MCP servers can reach: 
 
 **Siblings:** maximus-ai-safety-governance, maximus-agent-design, maximus-devops-ship, maximus-debug-incident, maximus-mcp-stateless-migration.
 
-Drafted by the skill scout on 2026-10-07. Unreviewed until promoted. The scoring weights are a starting heuristic, not a standard.
+Drafted by the skill scout on 2026-10-07; promoted to core on 2026-11-30 after review (sources re-checked that day). The scoring weights are a starting heuristic, not a standard.

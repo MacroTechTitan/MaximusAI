@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-instruction-audit
 description: "Audit the instruction files a coding agent will load and obey (AGENTS.md, CLAUDE.md, rules, imports, global config) before it starts: safe start folders, read files you did not write, detect config drift such as rogue MCP servers or changed API endpoints, and enforce with settings and hooks. Use for 'AGENTS.md attack', 'poisoned CLAUDE.md'."
-metadata: {"openclaw": {"emoji": "📜", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Instruction Audit
@@ -19,7 +19,7 @@ Know exactly which instruction files and settings will shape an agent session, k
 | Which instruction files load, whether they are trustworthy, and config drift | this skill |
 | OS-level containment of the agent runtime | maximus-coding-agent-sandbox (incubator) |
 | Vetting packages an agent wants to install | maximus-agent-dependency-vetting (incubator) |
-| Credentials the agent holds and how to revoke them | maximus-agent-access-review (incubator) |
+| Credentials the agent holds and how to revoke them | maximus-agent-access-review (core) |
 | Prompt-injection defense inside an AI product | maximus-ai-safety-governance |
 
 ## Core workflow

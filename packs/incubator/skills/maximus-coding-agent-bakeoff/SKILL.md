@@ -1,7 +1,7 @@
 ---
 name: maximus-coding-agent-bakeoff
 description: "Pick a coding agent (model plus harness) with a bake-off on tasks mined from your own merged changes: repeated attempts, pass rate with intervals, cost per pass including failed runs, reward-hack checks, and sanity anchors before trusting rankings. Use for 'which coding agent should we use', 'Claude Code vs Codex', 'harness comparison'."
-metadata: {"openclaw": {"emoji": "🏁", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Coding Agent Bake-off

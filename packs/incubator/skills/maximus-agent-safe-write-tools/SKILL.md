@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-safe-write-tools
 description: "Design agent tools so consequential writes (cancel, delete, refund, update) land on the right record: lookups that list competing matches instead of counting or returning the first, a disambiguating key the user supplies, destructive-tool marking, and evals that vary what tools show. Use for 'agent acted on the wrong record', 'safe write tools'."
-metadata: {"openclaw": {"emoji": "🎯", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Safe-Write Tools
@@ -19,7 +19,7 @@ Make wrong-record writes structurally hard: the lookup exposes every candidate w
 | Lookup and write tools that cannot silently pick the wrong record | this skill |
 | General tool definitions, loop control, memory | maximus-agent-design |
 | Who approves an agent's actions and whether approvals are real | maximus-agent-oversight-integrity (incubator) |
-| What the agent's credentials are allowed to touch | maximus-agent-access-review (incubator) |
+| What the agent's credentials are allowed to touch | maximus-agent-access-review (core) |
 | Prompt wording and injection defenses | maximus-prompt-engineering, maximus-ai-safety-governance |
 
 ## Core workflow

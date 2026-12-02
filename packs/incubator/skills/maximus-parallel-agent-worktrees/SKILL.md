@@ -1,7 +1,7 @@
 ---
 name: maximus-parallel-agent-worktrees
 description: "Run several coding agents at once without collisions: one git worktree and branch per task, file-overlap check before splitting, per-worktree ports, env, deps and data, review and merge one at a time with a combined test run, then clean up. Use for 'parallel agents', 'git worktree', 'multiple Claude Code sessions', 'agents on separate branches'."
-metadata: {"openclaw": {"emoji": "🌳", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Parallel Agent Worktrees

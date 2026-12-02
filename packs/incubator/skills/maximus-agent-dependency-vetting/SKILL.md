@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-dependency-vetting
 description: "Vet packages an AI assistant or coding agent wants to install before anything runs: registry existence, first-publish age, publisher check, install-script blocking, release-age cooldowns, hash-pinned locks, and a human gate on new names. Use for 'slopsquatting', 'hallucinated package', 'agent npm install', 'is this package real'."
-metadata: {"openclaw": {"emoji": "🔎", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Dependency Vetting
@@ -18,7 +18,7 @@ Stop hallucinated, squatted, and freshly published packages from reaching a deve
 |---|---|
 | Check that a package an agent proposes is real, old enough, and from the expected publisher | this skill |
 | Contain what the agent can read, write, and reach while it runs | maximus-coding-agent-sandbox (incubator) |
-| Scope and expire the tokens an install could steal | maximus-agent-access-review (incubator) |
+| Scope and expire the tokens an install could steal | maximus-agent-access-review (core) |
 | General code review of the diff that adds the dependency | maximus-code-review |
 | CI/CD pipeline and secret handling | maximus-devops-ship |
 

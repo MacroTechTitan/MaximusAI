@@ -1,7 +1,7 @@
 ---
 name: maximus-llm-api-data-retention
 description: "Audit and set what LLM providers keep from your API traffic: per-provider defaults (stored responses, request logs, abuse-monitoring copies, uploaded files), project vs request settings, store=false, zero data retention, and a retention inventory. Use for 'does OpenAI store my prompts', 'Gemini logging', 'store=false', 'LLM data retention'."
-metadata: {"openclaw": {"emoji": "🗄️", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — LLM API Data Retention

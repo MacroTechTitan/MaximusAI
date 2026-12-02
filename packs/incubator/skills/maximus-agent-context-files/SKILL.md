@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-context-files
 description: "Write AGENTS.md and CLAUDE.md rules coding agents actually follow, measure compliance per harness and model, and move must-hold rules into hooks, deny rules, or CI. Covers wording (direct beats conditional), size, path-scoped rules, and checks on real session diffs. Use for 'agents ignore AGENTS.md', 'write CLAUDE.md', 'make rules stick'."
-metadata: {"openclaw": {"emoji": "📏", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Context Files

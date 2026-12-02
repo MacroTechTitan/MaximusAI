@@ -1,7 +1,7 @@
 ---
 name: maximus-coding-agent-sandbox
 description: "Contain coding agents (Claude Code, Codex, OpenClaw, others) with an OS-enforced boundary: pick the layer per risk, strict sandbox mode, secret read denies, narrow egress allowlist, protect auto-executed paths, wrap MCP servers and hooks, and prove it with probes. Use for 'sandbox coding agent', 'YOLO mode safely', 'agent egress allowlist'."
-metadata: {"openclaw": {"emoji": "📦", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Coding Agent Sandbox
@@ -17,7 +17,7 @@ Run coding agents with fewer prompts or fully unattended without handing them yo
 | Need | Use |
 |---|---|
 | OS-level containment for a coding agent's runtime | this skill |
-| Inventory and right-size agent credentials and grants | maximus-agent-access-review (incubator) |
+| Inventory and right-size agent credentials and grants | maximus-agent-access-review (core) |
 | Prompt-injection defense and output filtering in an AI product | maximus-ai-safety-governance |
 | Agent design: tools, loop, memory | maximus-agent-design |
 | CI/CD secrets and deploy pipelines | maximus-devops-ship |

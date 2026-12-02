@@ -1,7 +1,7 @@
 ---
 name: maximus-local-decision-models
 description: "Use local decision models (System One /v1/systemone in Ollama, llama.cpp, vLLM Semantic Router) for routing, triage, moderation, and agent-step checks: typed questions, per-model confidence cutoffs from labeled data, human or LLM fallback. Use for 'decision model', 'systemone', 'local classifier', 'route requests locally'."
-metadata: {"openclaw": {"emoji": "🎯", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Local Decision Models

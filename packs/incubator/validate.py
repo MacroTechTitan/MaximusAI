@@ -3,7 +3,7 @@
 
 Usage: validate.py packs/incubator/skills/maximus-<name> [...]
 """
-import glob, json, os, re, sys
+import glob, json, os, re, shutil, subprocess, sys
 
 REQUIRED = ["SKILL.md", "HOWTO.md", "README.md"]
 SECRET = re.compile(r"(sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----|xox[bp]-[A-Za-z0-9-]{10,})")
@@ -62,15 +62,29 @@ def check(path):
                     errs.append(f"description is {len(desc)} chars; max 350")
             except Exception:
                 errs.append("description must be a JSON-quoted single-line string")
-            try:
-                meta = json.loads(fm.get("metadata", ""))
-                if meta.get("openclaw", {}).get("source") != "maximus-scout":
-                    errs.append('metadata.openclaw.source must be "maximus-scout"')
-            except Exception:
-                errs.append("metadata must be single-line JSON")
+            # metadata is single-line JSON wrapped in single quotes. Bare {...} is
+            # rejected by agentskills validate (YAML flow mapping); the quotes keep
+            # it a plain string for both OpenClaw parsers (line and YAML).
+            raw = fm.get("metadata", "").strip()
+            if not (len(raw) > 2 and raw[0] == "'" and raw[-1] == "'"):
+                errs.append("metadata must be single-line JSON wrapped in single quotes: metadata: '{\"openclaw\": {...}}'")
+            else:
+                try:
+                    meta = json.loads(raw[1:-1])
+                    oc = meta.get("openclaw", {})
+                    if oc.get("source") != "maximus-scout":
+                        errs.append('metadata.openclaw.source must be "maximus-scout"')
+                    if "emoji" in oc:
+                        errs.append("metadata.openclaw must not carry an emoji")
+                except Exception:
+                    errs.append("metadata must be valid JSON inside the single quotes")
         for h in ("## Purpose", "## Scope boundary", "## Core workflow", "## Anti-patterns", "## Output"):
             if h not in t:
                 errs.append(f"SKILL.md missing section '{h}'")
+    if shutil.which("agentskills"):
+        r = subprocess.run(["agentskills", "validate", path], capture_output=True, text=True)
+        if r.returncode != 0:
+            errs.append("agentskills validate failed: " + (r.stdout + r.stderr).strip().splitlines()[-1])
     if name_dir in existing_names(repo_root(path), path):
         errs.append(f"name collision: {name_dir} already exists")
     for f in glob.glob(os.path.join(path, "**/*"), recursive=True):

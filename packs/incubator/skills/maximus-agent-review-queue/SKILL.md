@@ -1,7 +1,7 @@
 ---
 name: maximus-agent-review-queue
 description: "Keep code review from becoming the bottleneck once coding agents open more PRs: measure backlog wait, active review time, and merge share for agent vs human PRs, cap agent work in flight per reviewer, require evidence before review, and widen who can approve. Use for 'review is the bottleneck', 'too many agent PRs', 'PR queue'."
-metadata: {"openclaw": {"emoji": "🚦", "pillar": "ai-engineering", "source": "maximus-scout"}}
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
 ---
 
 # Maximus — Agent Review Queue
