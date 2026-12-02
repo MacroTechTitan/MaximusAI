@@ -34,6 +34,7 @@ Newest first. The scout appends one row per skill it ships.
 
 | Date | Skill | Trend signal | Sources | Status |
 |---|---|---|---|---|
+| 2026-12-02 | `maximus-llm-trading-backtest-audit` | Look-ahead-free benchmarks find LLM trading agents earn beta, not alpha; model cutoffs and date prompts are not safeguards | [arXiv 2611.19530](https://arxiv.org/html/2611.19530), [arXiv 2611.24133](https://arxiv.org/html/2611.24133v1), [arXiv 2611.06808](https://arxiv.org/html/2611.06808) | incubating |
 | 2026-12-02 | `maximus-agent-cache-aware-context` | Agent-loop cost is dominated by cache reads; mid-context pruning and shorter prompts can raise cost | [arXiv 2611.22238](https://arxiv.org/abs/2611.22238), [arXiv 2610.15093](https://arxiv.org/html/2610.15093), [arXiv 2610.34817](https://arxiv.org/html/2610.34817v1), [arXiv 2611.12122](https://arxiv.org/html/2611.12122v1) | incubating |
 | 2026-11-25 | `maximus-agent-review-queue` | Coding agents raise PRs opened but code review becomes the bottleneck; commits rise far more than releases | [Chen and Stratton](https://fion.ac/jellyfish.pdf), [NBER w35275](https://www.nber.org/papers/w35275) | incubating |
 | 2026-11-25 | `maximus-mcp-server-exposure-check` | Most registry MCP servers list tools to anonymous clients; SDK audience-check fix ships disabled | [Spellwarden](https://spellwarden.ai/research/mcp-server-security-2026-11), [mcpprobe](https://mcpprobe.tech/research/state-of-mcp-security), [NX Dev Solutions](https://nxdevsolutions.com/blog/mcp-server-cve-november-2026) | incubating |
