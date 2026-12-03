@@ -1,4 +1,4 @@
-# maximus-local-decision-models (incubator)
+# maximus-local-decision-models
 
 Local decision models through the System One `/v1/systemone` API (Ollama, llama.cpp, vLLM Semantic Router) for routing, triage, moderation, and agent-step checks, with per-model confidence cutoffs set from labeled data and a fallback for the rest.
 
@@ -8,4 +8,4 @@ Local decision models through the System One `/v1/systemone` API (Ollama, llama.
 
 **Siblings:** maximus-llm-model-selection, maximus-ollama-ops, maximus-slm-local-stack, maximus-slm-tool-calling, maximus-slm-eval.
 
-Drafted by the skill scout on 2026-10-14. Unreviewed until promoted.
+Drafted by the skill scout on 2026-10-14; promoted to core on 2026-12-03 after review (every reference URL re-opened that day; corrections recorded in the references file).
