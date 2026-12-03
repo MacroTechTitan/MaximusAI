@@ -147,6 +147,8 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 | [`maximus-agent-oversight-integrity`](./packs/incubator/skills/maximus-agent-oversight-integrity) | Keep agents from weakening the monitors, alerts, audit logs, and tests that watch them, and check their self-reports against the diff |
 | [`maximus-agent-dependency-vetting`](./packs/incubator/skills/maximus-agent-dependency-vetting) | Vet packages an AI agent proposes before install: registry existence, first-publish age, publisher, scripts off, release-age cooldown, hashed locks |
 | [`maximus-agent-web-identity`](./packs/incubator/skills/maximus-agent-web-identity) | Make agents identifiable to sites with Web Bot Auth signing, use sanctioned channels, and verify agent traffic with per-operator policy |
+| [`maximus-agent-cache-aware-context`](./packs/incubator/skills/maximus-agent-cache-aware-context) | Manage agent-loop context under prefix caching: per-turn cache accounting, append-only history, compaction only past break-even, prefix-stability checks |
+| [`maximus-llm-trading-backtest-audit`](./packs/incubator/skills/maximus-llm-trading-backtest-audit) | Audit an LLM trading-agent backtest: point-in-time inputs, measured model memory, blind and named runs, alpha versus beta, baselines, seeds, costs |
 | [`maximus-local-decision-models`](./packs/incubator/skills/maximus-local-decision-models) | Local decision models over the System One API for routing, triage, and agent-step checks, with per-model confidence cutoffs from labeled data |
 | [`maximus-coding-agent-sandbox`](./packs/incubator/skills/maximus-coding-agent-sandbox) | OS-enforced containment for coding agents: isolation layer per risk, strict settings, secret read denies, egress allowlist, probes |
 
