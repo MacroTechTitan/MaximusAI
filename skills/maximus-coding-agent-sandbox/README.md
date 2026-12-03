@@ -1,4 +1,4 @@
-# maximus-coding-agent-sandbox (incubator)
+# maximus-coding-agent-sandbox
 
 OS-enforced containment for coding agents: choose the isolation layer per risk, strict sandbox settings, explicit secret read denies, narrow egress allowlists, protected auto-executed paths, audited exclusions, throwaway credentials, and probes that prove the boundary.
 
@@ -8,4 +8,4 @@ OS-enforced containment for coding agents: choose the isolation layer per risk, 
 
 **Siblings:** maximus-agent-access-review, maximus-ai-safety-governance, maximus-agent-design, maximus-devops-ship, maximus-openclaw-local.
 
-Drafted by the skill scout on 2026-10-14. Unreviewed until promoted.
+Drafted by the skill scout on 2026-10-14; promoted to core on 2026-12-03 after review (every reference URL re-opened that day; corrections recorded in the references file).

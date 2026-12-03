@@ -1,7 +1,7 @@
 ---
 name: maximus-local-decision-models
-description: "Use local decision models (System One /v1/systemone in Ollama, llama.cpp, vLLM Semantic Router) for routing, triage, moderation, and agent-step checks: typed questions, per-model confidence cutoffs from labeled data, human or LLM fallback. Use for 'decision model', 'systemone', 'local classifier', 'route requests locally'."
-metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus-scout"}}'
+description: "Use decision models over the System One /v1/systemone API (Ollama, llama.cpp, vLLM SR) for routing, triage, and agent-step checks, with per-model confidence cutoffs from labeled data and a fallback. Use for 'decision model', 'systemone', 'local classifier'."
+metadata: '{"openclaw": {"pillar": "ai-engineering", "source": "maximus"}}'
 ---
 
 # Maximus — Local Decision Models
@@ -26,7 +26,7 @@ Replace generative calls that are really classifications with a local decision m
 ## Core workflow
 
 1. **Confirm it is a decision.** The output must be one of a fixed set of options, a yes/no probability, or a level on an ordered scale. If the task needs free text, extraction, or tool calls, this is the wrong tool.
-2. **Pick the runtime you already run.** Ollama (v0.35.0+), llama.cpp `llama-server`, or vLLM Semantic Router all serve the same `POST /v1/systemone` shape: a `state` and named `questions`. Clients move between them by changing the base URL.
+2. **Pick the runtime you already run.** Ollama (v0.35.0+), llama.cpp `llama-server`, or vLLM Semantic Router all serve the same `POST /v1/systemone` shape: a `state` and named `questions`. Clients move between them by changing the base URL. Ollama cloud models also serve it (v0.40.5+, paid); keep local as the default when privacy or per-call cost is the reason for using a decision model.
 3. **Write the questions.** One named question per decision. Use `choice` for labels, `noul` for yes/no, `score` for ordered levels (lowest first). Give every option a description; bare labels misroute.
 4. **Build a labeled set first.** Collect real inputs with the correct answer, including vague and adversarial ones. Without labels you cannot choose a cutoff.
 5. **Try two or three model sizes.** A sub-1B model may be enough and is far faster; a larger one knows more. Compare on your labeled set, not on a leaderboard.

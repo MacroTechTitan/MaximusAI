@@ -18,7 +18,7 @@ Produce context files that are short, concrete, and worded for compliance; measu
 |---|---|
 | Writing context-file rules, measuring compliance, choosing what becomes a hook | this skill |
 | Which instruction files load, whether they are trustworthy, config drift | maximus-agent-instruction-audit (incubator) |
-| OS-level containment of the agent | maximus-coding-agent-sandbox (incubator) |
+| OS-level containment of the agent | maximus-coding-agent-sandbox (core) |
 | Protecting monitors and alerts from agent edits | maximus-agent-oversight-integrity (incubator) |
 | System prompts and few-shot design for LLM products | maximus-prompt-engineering |
 
