@@ -17,7 +17,7 @@ Make oversight hard for an agent to weaken, impossible to weaken silently, and i
 | Need | Use |
 |---|---|
 | Protecting monitors, alerts, audit logs, and their tests from agent edits; verifying agent claims against diffs | this skill |
-| Runtime containment (files, network) of a coding agent | maximus-coding-agent-sandbox (incubator) |
+| Runtime containment (files, network) of a coding agent | maximus-coding-agent-sandbox (core) |
 | Audit logs and governance controls inside an AI product | maximus-ai-safety-governance |
 | Verifying factual claims in written answers | maximus-chain-of-verification |
 | Production quality monitoring and rollback for models | maximus-mlops-deploy |
