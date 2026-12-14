@@ -152,6 +152,23 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 
 **Running on a local model?** Read [`maximus-openclaw-local`](./skills/maximus-openclaw-local) first. Maximus injects about 8,000 tokens per run, and Ollama's default context on most consumer machines is 4,096, so the prompt gets silently truncated unless you set the context explicitly.
 
+### Portfolio
+
+Maximus is built by [Macro Tech Titan](https://macrotechtitan.com), and the same team ships these products. Details, status and the source of each claim are in [`docs/portfolio.md`](./docs/portfolio.md).
+
+| Product | What it does |
+|---|---|
+| [OptimaQuant](https://optimaquant.com) | Trading signal marketplace plus Earnings Radar |
+| [Deal Match AI](https://dealmatch.macrotechtitan.com) | AI-assisted deal flow and investor matching, with prospect-discovery agents |
+| [TitanShield](https://shield.macrotechtitan.com) | Free cybersecurity audit: live threat intel and a local Claude Code self-audit kit |
+| [WindowZen Optimizer](https://windowzen.macrotechtitan.com) | Free, code-signed Windows cleanup, including AI and dev caches ([source](https://github.com/MacroTechTitan/WindowZenOptimization)) |
+| [TelePath OS](https://telepath-os.com) | Encrypted messaging and file exchange built for an agentic world (beta) |
+| [ExoTrade](https://exotrade.org) | Technology exchange for traders, researchers and investors (Phase 1 applications) |
+| [DevOS](https://devos.macrotechtitan.com) | Product interview to scored architecture, blueprint and Decision Ledger ([docs](https://github.com/MacroTechTitan/devos-docs)) |
+| [Anything](https://anything.macrotechtitan.com) | Physical product ideas to design, print, marketplace and retail |
+
+Open source: [AI-Connect](https://github.com/MacroTechTitan/AI-Connect) (MIT) · [disclosure-ark](https://github.com/MacroTechTitan/disclosure-ark) (AGPL-3.0) · [OmniLang](https://github.com/MacroTechTitan/OmniLang) · [more](./docs/portfolio.md#open-source-from-macro-tech-titan).
+
 ### Homepage sync
 
 The live site at [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) is managed by Lovable. When the skill catalog changes, edit [`docs/lovable-homepage-prompt.md`](./docs/lovable-homepage-prompt.md) first, then paste its **Copy-paste prompt for Lovable** block into Lovable to regenerate the homepage. This keeps the site, README, and skill library in sync.
