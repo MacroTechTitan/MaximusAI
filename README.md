@@ -218,6 +218,20 @@ npm run dev
 
 See each agent's own README for details.
 
+## Packages (shared code)
+
+Framework-agnostic libraries that MTT platforms import instead of
+re-implementing. The design and rules for each live in
+[DevOS](https://docs.devos.macrotechtitan.com); the code lives here.
+
+| Package | Description | Spec |
+|---|---|---|
+| [`domain-verification`](./packages/domain-verification) | Domain ownership verification: DNS TXT, `.well-known` file, DNS provider detection, SSRF-guarded fetch, Domain Connect discovery and signed apply URLs. | [Domain Ownership Verification](https://docs.devos.macrotechtitan.com/architecture/domain-verification) |
+
+```bash
+cd packages/domain-verification && npm install && npm test
+```
+
 ---
 
 ## Why it's free — honestly
@@ -241,8 +255,10 @@ MaximusAI/
 ├── config/        example OpenClaw config
 ├── install.sh     symlinks the kit into ~/.openclaw/workspace
 ├── CLAUDE.md      build brief for agent-driven development
-└── agents/        standalone deployable agent apps
-    └── <name>/    self-contained project (client + server)
+├── agents/        standalone deployable agent apps
+│   └── <name>/    self-contained project (client + server)
+└── packages/      framework-agnostic shared libraries (TypeScript)
+    └── <name>/    one package per reusable pattern
 ```
 
 The workhorse **core is generic** — it knows nothing about any specific project.
