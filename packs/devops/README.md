@@ -19,6 +19,16 @@ default** — Maximus core stays generic; you opt into packs.
   exactly why it lives in a pack rather than in `skills/`. See non-negotiable #2
   in [`CLAUDE.md`](../../CLAUDE.md).
 
+- **mtt-build-right** — the quality gate for every Macro Tech Titan build,
+  import, fix or hand-off: never invent data, URLs or counts; reproduce a bug
+  before fixing it; parse the real file and reconcile counts end to end; run
+  the real user flow in Playwright before hand-off; and report root cause, PR,
+  proof, live status and one next step. Mirrors the DevOS constitution page
+  [Build Right](https://docs.devos.macrotechtitan.com/constitution/build-right).
+
+  Project-specific (it names MTT products and the operator's standing rules),
+  so it lives in this pack, not in core.
+
 - **maximus-mcp-stateless-migration** — move an MCP server to the 2026-07-28
   stateless protocol revision without breaking legacy clients: `server/discover`,
   per-request metadata, explicit state handles instead of sessions, MRTR instead
@@ -36,6 +46,7 @@ Link the skills you want into your workspace:
 
 ```bash
 ln -sfn "$(pwd)/packs/devops/skills/mtt-claude-cursor" "$HOME/.openclaw/workspace/skills/mtt-claude-cursor"
+ln -sfn "$(pwd)/packs/devops/skills/mtt-build-right" "$HOME/.openclaw/workspace/skills/mtt-build-right"
 ln -sfn "$(pwd)/packs/devops/skills/maximus-mcp-stateless-migration" "$HOME/.openclaw/workspace/skills/maximus-mcp-stateless-migration"
 ```
 
