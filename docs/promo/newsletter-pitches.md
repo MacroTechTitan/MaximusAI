@@ -1,5 +1,7 @@
 # Newsletter pitches — 8 outlets
 
+> **Superseded 2026-12-25 by [`launch-plan-2026-12.md`](./launch-plan-2026-12.md).** Counts and claims below are from the 49-skill release. Do not post this text as is.
+
 Refreshed 2026-09-20 for the Film Pack launch. Added IndieWire Craft and No Film School for the film-audience channel. Every pitch now leads with the differentiator that lands hardest for that specific outlet.
 
 Standard rules for all:

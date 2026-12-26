@@ -2,14 +2,16 @@
 
 # Maximus 🐴
 
-### The workhorse of Macro Tech Titan.
+### 64 free agent skills for Claude Code, Codex, Cursor, and OpenClaw.
+
+The workhorse of Macro Tech Titan.
 
 **Not a model. A workhorse.** You bring the intelligence — Maximus brings the
 labor, the tools, and the muscle to execute it.
 
 Free · Open · Ungated, forever · Runs on any model, or a free local one
 
-[maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) · [Quickstart](#quickstart) · [Agents](#agents-standalone-apps) · [For developers](#for-developers)
+[maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) · [Install](#install) · [Quickstart](#quickstart) · [Agents](#agents-standalone-apps) · [For developers](#for-developers)
 
 ![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)
 ![Skills](https://img.shields.io/badge/skills-64-orange?style=flat-square)
@@ -22,6 +24,42 @@ Free · Open · Ungated, forever · Runs on any model, or a free local one
 </div>
 
 > If Maximus is useful to you, a **star** helps others find it. That's the only ask.
+
+---
+
+## Install
+
+One skill, into whichever agent you use:
+
+```bash
+npx skills add MacroTechTitan/MaximusAI --skill maximus-problem-solving
+```
+
+Drop `--skill` to pick from the core list, or add `--list` to look without installing.
+
+As a Claude Code plugin (2.1.275 or later), core first, then any pack you want:
+
+```
+/plugin install maximus --marketplace MacroTechTitan/MaximusAI
+/plugin install maximus-ai-seo --marketplace MacroTechTitan/MaximusAI
+/plugin install maximus-dev-workflow --marketplace MacroTechTitan/MaximusAI
+/plugin install maximus-film --marketplace MacroTechTitan/MaximusAI
+/plugin install maximus-private-securities --marketplace MacroTechTitan/MaximusAI
+/plugin install maximus-incubator --marketplace MacroTechTitan/MaximusAI
+```
+
+The core plugin adds about 4,300 tokens to every session, by Claude Code's estimate, because each skill's description is always loaded. If you only need a few, install them one at a time. `maximus-incubator` is experimental. For the full OpenClaw kit, use the [Quickstart](#quickstart).
+
+**Try one without installing anything.** This scans a skill folder you are about to trust, reads every file, and runs none of them:
+
+```bash
+curl -sO https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/packs/incubator/skills/maximus-agent-skill-vetting/examples/skill_intake_scan.py
+python3 skill_intake_scan.py path/to/some-skill
+```
+
+It is a heuristic, so a clean scan is a reason to keep reading, not a clearance.
+
+**How it compares.** [anthropics/skills](https://github.com/anthropics/skills), [mattpocock/skills](https://github.com/mattpocock/skills), and [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) are far more widely used, and the last two focus on software engineering. Maximus is broader: local models, agent security, research, and film production sit next to the engineering skills. Skills mix freely, so take what helps from each.
 
 ---
 

@@ -1,0 +1,138 @@
+{
+  "name": "maximus-ai",
+  "owner": {
+    "name": "Macro Tech Titan",
+    "url": "https://github.com/MacroTechTitan"
+  },
+  "description": "Free, MIT-licensed agent skills: build, AI engineering, research, SEO, and film.",
+  "plugins": [
+    {
+      "name": "maximus",
+      "source": "./",
+      "strict": false,
+      "description": "Core skills: problem solving, build and ship, AI engineering, local models, research.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./skills/file-ops",
+        "./skills/maximus-agent-access-review",
+        "./skills/maximus-agent-design",
+        "./skills/maximus-ai-cost-control",
+        "./skills/maximus-ai-data-pipeline",
+        "./skills/maximus-ai-fluency-for-builders",
+        "./skills/maximus-ai-product-spec",
+        "./skills/maximus-ai-safety-governance",
+        "./skills/maximus-ai-ux-patterns",
+        "./skills/maximus-brain",
+        "./skills/maximus-build-feature",
+        "./skills/maximus-chain-of-verification",
+        "./skills/maximus-code-review",
+        "./skills/maximus-coding-agent-sandbox",
+        "./skills/maximus-contact-intelligence",
+        "./skills/maximus-counterparty-discovery",
+        "./skills/maximus-debug-incident",
+        "./skills/maximus-deep-research",
+        "./skills/maximus-deep-research-pro",
+        "./skills/maximus-design-spec",
+        "./skills/maximus-devops-ship",
+        "./skills/maximus-eval-and-test",
+        "./skills/maximus-fine-tuning",
+        "./skills/maximus-fintech-payments",
+        "./skills/maximus-investigative-research",
+        "./skills/maximus-k3-model-selection",
+        "./skills/maximus-k3-self-hosting",
+        "./skills/maximus-literature-review",
+        "./skills/maximus-llm-model-selection",
+        "./skills/maximus-local-decision-models",
+        "./skills/maximus-local-research-assistant",
+        "./skills/maximus-mlops-deploy",
+        "./skills/maximus-ollama-ops",
+        "./skills/maximus-openclaw-local",
+        "./skills/maximus-people-finder",
+        "./skills/maximus-people-finder-recruiter",
+        "./skills/maximus-plan-implementation",
+        "./skills/maximus-platform-baseline",
+        "./skills/maximus-problem-solving",
+        "./skills/maximus-prompt-engineering",
+        "./skills/maximus-python-scientific",
+        "./skills/maximus-rag-pipeline",
+        "./skills/maximus-replit-handoff-pro",
+        "./skills/maximus-slm-eval",
+        "./skills/maximus-slm-local-finetune",
+        "./skills/maximus-slm-local-stack",
+        "./skills/maximus-slm-tool-calling",
+        "./skills/maximus-transaction-analyst",
+        "./skills/maximus-write-article",
+        "./skills/memory-keeper",
+        "./skills/web-research"
+      ]
+    },
+    {
+      "name": "maximus-ai-seo",
+      "source": "./",
+      "strict": false,
+      "description": "Opt-in pack: technical, content, and AI-answer SEO.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./packs/ai-seo/maximus-aeo-optimization",
+        "./packs/ai-seo/maximus-ai-seo-strategy",
+        "./packs/ai-seo/maximus-content-seo",
+        "./packs/ai-seo/maximus-geo-optimization",
+        "./packs/ai-seo/maximus-llm-visibility-tracking",
+        "./packs/ai-seo/maximus-seo-audit",
+        "./packs/ai-seo/maximus-technical-seo"
+      ]
+    },
+    {
+      "name": "maximus-dev-workflow",
+      "source": "./",
+      "strict": false,
+      "description": "Opt-in pack: Claude Code and Cursor workflow, build quality gate, MCP migration.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./packs/devops/skills/maximus-mcp-stateless-migration",
+        "./packs/devops/skills/mtt-build-right",
+        "./packs/devops/skills/mtt-claude-cursor"
+      ]
+    },
+    {
+      "name": "maximus-film",
+      "source": "./",
+      "strict": false,
+      "description": "Opt-in pack: screenplay, schedule, budget, post, and delivery for feature films.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./packs/film/maximus-film-budget",
+        "./packs/film/maximus-filmhub-delivery",
+        "./packs/film/maximus-post-pipeline",
+        "./packs/film/maximus-production-schedule",
+        "./packs/film/maximus-screenplay-format"
+      ]
+    },
+    {
+      "name": "maximus-private-securities",
+      "source": "./",
+      "strict": false,
+      "description": "Opt-in pack: find shareholders of private companies from public data.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./packs/privsec/skills/find-shareholders"
+      ]
+    },
+    {
+      "name": "maximus-incubator",
+      "source": "./",
+      "strict": false,
+      "description": "Experimental: machine-drafted skills that have not passed human promotion review.",
+      "license": "MIT",
+      "homepage": "https://maximus.macrotechtitan.com",
+      "skills": [
+        "./packs/incubator/skills"
+      ]
+    }
+  ]
+}
