@@ -5,8 +5,8 @@ its blocks into Lovable.
 
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
-**Total skills:** 59 across 4 pillars + 4 opt-in packs (44 in `skills/`, 7 in `packs/ai-seo/`, 2 in `packs/devops/`, 5 in `packs/film/`, 1 in `packs/privsec/`)
-**Last updated:** 2026-12-13
+**Total skills:** 62 across 4 pillars + 4 opt-in packs (47 in `skills/`, 7 in `packs/ai-seo/`, 2 in `packs/devops/`, 5 in `packs/film/`, 1 in `packs/privsec/`)
+**Last updated:** 2026-12-25
 
 ## How to use this file
 
@@ -30,22 +30,22 @@ file.
 ## Block 1 — homepage
 
 ```
-Update the MaximusAI homepage to feature the full 59-skill Maximus suite across
+Update the MaximusAI homepage to feature the full 62-skill Maximus suite across
 4 pillars and 4 opt-in packs. Match the existing visual language exactly — do
 not redesign, do not introduce new fonts, colors, gradients, or layouts. This
 prompt describes the desired end state of the page; bring the page to it.
 
 ## Counts, headline, and SEO
 
-- Suite headline: "59 skills. 4 pillars. 4 packs. One workhorse."
+- Suite headline: "62 skills. 4 pillars. 4 packs. One workhorse."
 - Subhead: "Each skill is a self-contained instruction set an AI agent loads on
   demand. No dead weight, no hand-waving. Built for engineers, founders,
   scientists, and working filmmakers."
-- Update every hero, nav, badge, and footer instance of the skill count to 59. The
-  current page reads 57, which is out of date; the correct number is 59.
-- Title tag and Open Graph title: "MaximusAI — 59 skills for AI-native engineers
+- Update every hero, nav, badge, and footer instance of the skill count to 62. The
+  current page reads 59, which is out of date; the correct number is 62.
+- Title tag and Open Graph title: "MaximusAI — 62 skills for AI-native engineers
   and working filmmakers"
-- Meta and Open Graph description: "A suite of 59 AI agent skills across
+- Meta and Open Graph description: "A suite of 62 AI agent skills across
   engineering, AI, local models, research, people-finding, SEO, private
   securities, and feature-film production.
   Built for engineers, founders, scientists, and working filmmakers."
@@ -60,7 +60,7 @@ Those are dated records.
 - maximus-brain — Cognitive operating system: think-before-act, memory hygiene,
   depth-adaptive execution. The meta-skill that sits above the rest.
 
-## Pillar 2: Build & Ship (10 skills)
+## Pillar 2: Build & Ship (11 skills)
 
 - maximus-design-spec — Write a software design spec before code.
 - maximus-plan-implementation — Break an approved design into a minimum-change plan.
@@ -72,8 +72,9 @@ Those are dated records.
 - maximus-fintech-payments — Stripe, webhooks, idempotency, PCI awareness.
 - maximus-python-scientific — Reproducible pipelines: pinned deps, fixed seeds.
 - maximus-replit-handoff-pro — Production handoffs between Computer and Replit Agent.
+- maximus-platform-baseline — Launch floor for AI-built platforms: env vars, edge, headers, real 404s, SEO URLs, notifications, footer, monitoring.
 
-## Pillar 3: AI Engineering (23 skills)
+## Pillar 3: AI Engineering (25 skills)
 
 - maximus-agent-design — Tool loops, memory, recovery, 3-tier evals.
 - maximus-prompt-engineering — Production system prompts, JSON schemas, few-shot.
@@ -126,6 +127,14 @@ Those are dated records.
 - maximus-agent-access-review — Inventory and right-size what AI agents can
   reach: an owner and a scoped, expiring credential per agent and MCP server,
   toxic combinations flagged, tested revocation and restore drills.
+- maximus-coding-agent-sandbox — Contain coding agents with a boundary the
+  operating system enforces: the right isolation layer per risk, strict sandbox
+  settings, secret read denies, a narrow egress allowlist, protected auto-run
+  paths, and probes that prove it.
+- maximus-local-decision-models — Route, triage, and gate with decision models
+  over the /v1/systemone API (Ollama, llama.cpp, vLLM Semantic Router):
+  described options, a confidence cutoff per model from your own labeled data,
+  and a fallback for the rest.
 
 ## Pillar 4: Writing, Research & People-Finding (10 skills)
 
@@ -234,7 +243,7 @@ the existing muted body-text style, visually quieter than the pack sections.
 
 Heading: "Incubator — experimental"
 Text: "Machine-drafted skills from a weekly scout that tracks what is trending
-in AI. Off by default and not counted in the 59.
+in AI. Off by default and not counted in the 62.
 Treat them as drafts: nothing reaches the core suite without a human-reviewed
 promotion PR."
 Link: "Browse the incubator" →
@@ -353,10 +362,11 @@ https://github.com/MacroTechTitan/MaximusAI/blob/main/docs/portfolio.md
 
 ## NEW badges — exhaustive
 
-After this update, exactly two cards on the entire page carry a NEW badge:
+After this update, exactly three cards on the entire page carry a NEW badge:
 
-1. maximus-agent-access-review
-2. maximus-mcp-stateless-migration
+1. maximus-coding-agent-sandbox
+2. maximus-local-decision-models
+3. maximus-platform-baseline
 
 Every other card has no NEW badge. Remove any NEW badge not on that list.
 
@@ -365,7 +375,7 @@ Every other card has no NEW badge. Remove any NEW badge not on that list.
 Full-width CTA below the pillars:
 - Headline: "Try the workhorse."
 - Buttons: "Open the repo" → https://github.com/MacroTechTitan/MaximusAI
-  and "Read the latest post" → /blog/first-incubator-promotions
+  and "Read the latest post" → /blog/platform-baseline
 
 "Blog" appears in the main nav (the page itself comes from the second prompt).
 "Portfolio" appears in the main nav and scrolls to #portfolio.
@@ -390,9 +400,28 @@ state; bring the site to it.
 Route: /blog
 Layout: list of posts with title, date, and one-line excerpt, newest first.
 
-Ten posts:
+Twelve posts:
 
-1. Title: "Maximus grows to 59 — the first two incubator promotions"
+1. Title: "Maximus grows to 62 — a launch floor for AI-built platforms"
+   Date: 2026-12-12
+   Excerpt: "AI builders ship a working app in an afternoon and skip the floor
+   under it. maximus-platform-baseline is that floor: env vars, edge and TLS,
+   security headers, real 404s, SEO-friendly URLs, notifications, footer and
+   legal pages, and monitoring, with a read-only probe. Suite now at 62 skills."
+   Route: /blog/platform-baseline
+   Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-12-12-platform-baseline.md
+
+2. Title: "Maximus grows to 61 — sandboxes and decision models join core"
+   Date: 2026-12-03
+   Excerpt: "Two more scout-drafted skills passed the promotion gate after
+   every source was re-checked: maximus-coding-agent-sandbox for OS-enforced
+   containment of coding agents, and maximus-local-decision-models for routing
+   and triage over the /v1/systemone API. Five reference errors were corrected
+   on the way in. Suite now at 61 skills."
+   Route: /blog/sandbox-and-decision-models
+   Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-12-03-sandbox-and-decision-models.md
+
+3. Title: "Maximus grows to 59 — the first two incubator promotions"
    Date: 2026-11-30
    Excerpt: "The incubator's promotion gate, used for the first time. Two
    scout-drafted skills had every source re-checked and passed:
@@ -401,7 +430,7 @@ Ten posts:
    Route: /blog/first-incubator-promotions
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-11-30-first-incubator-promotions.md
 
-2. Title: "Maximus grows to 57 — your local model isn't reading the manual"
+4. Title: "Maximus grows to 57 — your local model isn't reading the manual"
    Date: 2026-09-30
    Excerpt: "Five skills for running Maximus on open-source local models:
    OpenClaw on Ollama, Ollama operations, reliable tool calling from small
@@ -411,7 +440,7 @@ Ten posts:
    Route: /blog/local-model-skills
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-09-30-local-model-skills.md
 
-3. Title: "Maximus grows to 51 — hallucination is usually an architecture bug"
+5. Title: "Maximus grows to 51 — hallucination is usually an architecture bug"
    Date: 2026-09-22
    Excerpt: "Two skills for small local models: maximus-slm-local-stack for
    hardware, KV-cache VRAM math, quantization and runtime, and
@@ -421,7 +450,7 @@ Ten posts:
    Route: /blog/slm-local-skills
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-09-22-slm-local-skills.md
 
-4. Title: "Maximus grows to 49 — the Film Pack, for working filmmakers"
+6. Title: "Maximus grows to 49 — the Film Pack, for working filmmakers"
    Date: 2026-09-20
    Excerpt: "Five opt-in skills for people who make films with cameras, cast,
    and a call sheet: Fountain screenplay formatting to industry-standard PDF and
@@ -431,7 +460,7 @@ Ten posts:
    Route: /blog/film-pack-launch
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-09-20-film-pack-launch.md
 
-5. Title: "Maximus grows to 44 — the approval treadmill"
+7. Title: "Maximus grows to 44 — the approval treadmill"
    Date: 2026-09-15
    Excerpt: "mtt-claude-cursor — the operating model for development driven by
    Claude Code inside Cursor. Pre-authorizes routine reversible in-repo work,
@@ -441,7 +470,7 @@ Ten posts:
    Route: /blog/mtt-claude-cursor
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-09-15-mtt-claude-cursor.md
 
-6. Title: "Maximus grows to 43 — adding the Transaction Analyst"
+8. Title: "Maximus grows to 43 — adding the Transaction Analyst"
    Date: 2026-08-13
    Excerpt: "maximus-transaction-analyst — turn a dense deal folder (emails,
    term sheets, closing docs, wires) into a two-page executive transaction memo.
@@ -450,7 +479,7 @@ Ten posts:
    Route: /blog/transaction-analyst
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-08-13-transaction-analyst.md
 
-7. Title: "Three skills that make Maximus research like a person"
+9. Title: "Three skills that make Maximus research like a person"
    Date: 2026-08-12
    Excerpt: "maximus-chain-of-verification, maximus-investigative-research, and
    maximus-literature-review — the reasoning-quality layer, the reporter's
@@ -458,7 +487,7 @@ Ten posts:
    Route: /blog/reasoning-and-research-skills
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-08-12-reasoning-and-research-skills.md
 
-8. Title: "Two Kimi K3 skills join Maximus"
+10. Title: "Two Kimi K3 skills join Maximus"
    Date: 2026-07-29
    Excerpt: "maximus-k3-model-selection and maximus-k3-self-hosting — pick the
    right frontier model when K3 is on the shortlist, and run K3 on your own GPUs
@@ -466,7 +495,7 @@ Ten posts:
    Route: /blog/kimi-k3-skills
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-07-29-kimi-k3-skills.md
 
-9. Title: "Maximus grows to 37 — adding Contact Intelligence"
+11. Title: "Maximus grows to 37 — adding Contact Intelligence"
    Date: 2026-07-23
    Excerpt: "A new skill for finding professional business emails from a
    LinkedIn URL — with pattern discovery, verification, and honest confidence
@@ -474,7 +503,7 @@ Ten posts:
    Route: /blog/contact-intelligence
    Source: https://raw.githubusercontent.com/MacroTechTitan/MaximusAI/main/blog/2026-07-23-contact-intelligence.md
 
-10. Title: "Introducing the Maximus Suite — 36 skills for AI-native engineers"
+12. Title: "Introducing the Maximus Suite — 36 skills for AI-native engineers"
    Date: 2026-07-20
    Excerpt: "36 skills. 5 pillars. One workhorse. The full suite for engineers,
    founders, and scientists building with AI — from cognitive OS to AI SEO."
@@ -483,7 +512,7 @@ Ten posts:
 
 ## Post pages
 
-A page at each of the ten routes above, fetching content from that post's
+A page at each of the twelve routes above, fetching content from that post's
 Source Markdown URL, rendered as a long-form article with:
 
 - Article title as H1
@@ -507,13 +536,13 @@ contrast and keyboard navigation.
 
 ## After pasting — verify
 
-1. Headline reads 59; no stray older count (including 57 or 55) outside blog excerpts.
-2. Pillar 3 shows 23 cards, Pillar 4 shows 10, the Dev Workflow Pack shows 2.
-3. Exactly two NEW badges on the whole page.
+1. Headline reads 62; no stray older count (including 61, 59, 57, or 55) outside blog excerpts.
+2. Pillar 2 shows 11 cards, Pillar 3 shows 25 cards, Pillar 4 shows 10, the Dev Workflow Pack shows 2.
+3. Exactly three NEW badges on the whole page.
 4. All four pack sections use the same opt-in styling, not a new design.
-5. `/blog` lists ten posts and every post route renders.
+5. `/blog` lists twelve posts and every post route renders.
 6. The incubator appears only as a short text note below the Private
-   Securities Pack, with no skill cards, and every count still reads 59.
+   Securities Pack, with no skill cards, and every count still reads 62.
 7. A Portfolio section titled "Built by Macro Tech Titan" sits above the
    "Try the workhorse." CTA with eight panels in the listed order. Each primary
    button opens its product site; only WindowZen and DevOS show "View source".
@@ -533,8 +562,10 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
-| 2026-12-13 | 59 | Portfolio section: eight Macro Tech Titan product CTA panels and an open-source link line; "Portfolio" nav link; verify check #7 | pending |
-| 2026-11-30 | 59 | First incubator promotions: `maximus-agent-access-review` (Pillar 3 → 23), `maximus-mcp-stateless-migration` (Dev Workflow Pack → 2); NEW badges moved to those two; blog post #10 | pending |
+| 2026-12-25 | 62 | `maximus-platform-baseline` (Pillar 2 → 11); NEW badges on the two 2026-12-03 promotions plus this one, since none has reached the site; blog post #12. Includes the unpasted 61 release. | pending |
+| 2026-12-03 | 61 | Incubator promotions: `maximus-coding-agent-sandbox` and `maximus-local-decision-models` (Pillar 3 → 25); NEW badges moved to those two; blog post #11. | pending |
+| 2026-12-13 | 59 | Portfolio section: eight Macro Tech Titan product CTA panels and an open-source link line; "Portfolio" nav link; verify check #7 | yes — confirmed 2026-12-25 (raw HTML: "Built by Macro Tech Titan", `id="portfolio"`) |
+| 2026-11-30 | 59 | First incubator promotions: `maximus-agent-access-review` (Pillar 3 → 23), `maximus-mcp-stateless-migration` (Dev Workflow Pack → 2); NEW badges moved to those two; blog post #10 | homepage yes — confirmed 2026-12-25 (raw HTML); blog block no — `/blog` does not list post #10 |
 | 2026-10-08 | 57 | Incubator note added below the packs (experimental, not counted, no cards); verify check #6 | yes — confirmed 2026-10-20 (raw HTML: "Incubator — experimental" note links packs/incubator, no incubator cards, counts 57) |
 | 2026-09-30 | 57 | Five local-model skills (Pillar 3 → 22); Private Securities Pack counted (+1); AI SEO reframed as a pack (4 pillars, 4 packs); all descriptions trimmed; blog post #9 | yes — confirmed 2026-10-06 (raw HTML: headline 57, 57 skill cards, 9 posts) |
 | 2026-09-22 | 51 | `maximus-slm-local-stack` + `maximus-local-research-assistant` (Pillar 3 → 17), blog post #8 | yes — confirmed 2026-09-30 (headline miscounted as 55) |
@@ -545,6 +576,8 @@ Newest first. The blocks above always reflect the newest row.
 | 2026-07-29 | 39 | Two Kimi K3 skills | yes |
 | 2026-07-23 | 37 | `maximus-contact-intelligence` | yes |
 | 2026-07-20 | 36 | Launch | yes |
+
+**Site state as of 2026-12-25 (raw HTML):** headline, title, and OG read 59; the two 59-release cards carry the only NEW badges; the Portfolio section and incubator note are live. Still missing: `/blog/first-incubator-promotions` is not listed on `/blog`, and "Read the latest post" still links to `/blog/local-model-skills`. Block 2 needs pasting.
 
 **Site state as of 2026-10-06 (raw HTML):** headline "57 skills. 4 pillars. 4 packs. One workhorse.", title/OG at 57, all 57 skill names present including the five local-model skills, `/blog` lists all nine posts, post routes return 200. NEW badges could not be confirmed from raw HTML; check visually.
 
