@@ -1,0 +1,6 @@
+# Serve at https://<host>/.well-known/security.txt on every host. RFC 9116.
+Contact: mailto:security@example.com
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Policy: https://example.com/security
+Canonical: https://example.com/.well-known/security.txt

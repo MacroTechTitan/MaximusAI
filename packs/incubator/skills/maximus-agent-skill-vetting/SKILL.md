@@ -19,7 +19,7 @@ Decide whether a third-party skill may be installed, and make sure an approved s
 | Vetting a third-party skill bundle before and after install | this skill |
 | Instruction files an agent loads from folders and home config (AGENTS.md, CLAUDE.md, rules) | maximus-agent-instruction-audit (incubator) |
 | A package the agent wants to install | maximus-agent-dependency-vetting (incubator) |
-| Running the agent in an isolated sandbox | maximus-coding-agent-sandbox (incubator) |
+| Running the agent in an isolated sandbox | maximus-coding-agent-sandbox (core) |
 | What the agent's credentials can reach | maximus-agent-access-review (core) |
 | Regression-testing a skill's behavior | maximus-skill-regression-eval (incubator) |
 | Responding after a bad skill already ran | maximus-agent-incident-response (incubator) |

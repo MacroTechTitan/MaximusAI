@@ -1,5 +1,7 @@
 # Concentrated launch bundle — 49 skills + Film Pack
 
+> **Superseded 2026-12-25 by [`launch-plan-2026-12.md`](./launch-plan-2026-12.md).** Counts and claims below are from the 49-skill release. Do not post this text as is.
+
 Refreshed 2026-09-20 for the Film Pack launch. Every asset now leads with the Film Pack as the differentiator, with the 49-skill breadth as reinforcement.
 
 Six assets, tuned per platform, ready to post in one 90-minute morning window. Post Tuesday or Wednesday. Never Monday (too much competition), never Friday (audience checking out).
@@ -38,7 +40,7 @@ Author here.
 
 Maximus is 49 open-source Agent Skills (SKILL.md format, MIT). Works with Claude, GPT, Gemini, Perplexity, and local models (Llama, Qwen, K3).
 
-The pattern I've been iterating on for two years is what I call the "workhorse" model. A model is intelligence for rent. A skill is a procedure — the specific gotchas a generic model would miss, which is where the value lives.
+The pattern behind it is what I call the "workhorse" model. A model is intelligence for rent. A skill is a procedure — the specific gotchas a generic model would miss, which is where the value lives.
 
 What's new in this launch: a Film Pack. 5 skills for working filmmakers, feature-length only, console-first, no generative video, no voice cloning, no AI slop. This is the pack that doesn't exist anywhere else in the AI-skill space, because every "AI filmmaking" tool of the last two years has been chasing the wrong problem (generate the frames) instead of the actual problem (format the screenplay, schedule the shoot, budget the film, coordinate post, deliver the master).
 
@@ -62,7 +64,7 @@ Happy to answer questions on the film pack specifically, the workhorse model, th
 ### HN posting rules
 
 - Do not ask friends to upvote from the same IP or new accounts (HN flags voting rings within minutes).
-- Do ask established HN users to genuinely engage — a real question in a comment, a real critique.
+- Do not ask anyone to upvote or comment. HN's Show HN guidelines rule it out.
 - Answer every top-level comment within 30 minutes for the first 4 hours.
 - If it doesn't front-page in 90 minutes, don't panic. Some posts climb slowly.
 
@@ -79,7 +81,7 @@ Maximus is now 49 open-source AI agent skills (works with local Llama/Qwen/K3) �
 ### Body
 
 ```
-Been iterating on this library for two years and shipped the 49th skill today. Full library at https://github.com/MacroTechTitan/MaximusAI (MIT).
+Shipped the 49th skill today. Full library at https://github.com/MacroTechTitan/MaximusAI (MIT).
 
 The format is Agent Skills (SKILL.md with YAML frontmatter — same format Claude Skills uses, portable to OpenAI Assistants, Perplexity, and any custom orchestrator). Because r/LocalLLaMA cares about running things locally, the two skills specifically for you:
 
@@ -115,7 +117,7 @@ Open-source console-based tools for working filmmakers: screenplay formatting, s
 ### Body
 
 ```
-Been shipping a library of AI agent skills for two years and today added a 5-skill pack specifically for working filmmakers. Everything free, MIT, no signup. Not a generative-video tool. Not an "AI filmmaking" tool. It formats, validates, schedules, budgets, and delivers work you already did.
+Today I added a 5-skill pack to my library of AI agent skills, specifically for working filmmakers. Everything free, MIT, no signup. Not a generative-video tool. Not an "AI filmmaking" tool. It formats, validates, schedules, budgets, and delivers work you already did.
 
 Every AI-tool launch of the last two years has taken a run at "filmmaking." Generate the frames. Generate the voice. Generate the cast. That's not filmmaking. It's slop. This pack is the opposite — it's for people who make features the old way (cameras, cast, shot list, call sheet, color bay, delivery master).
 
@@ -219,8 +221,7 @@ Use `docs/promo/social-shareable-pack.md` Block 4 verbatim. Post the whole threa
 ## The 90-minute launch morning — minute by minute
 
 **T-24h (Monday evening if launching Tuesday):**
-- DM 5-10 friends: "I'm launching Tuesday at 9 AM PT. Genuine engagement > upvotes. If it's useful to you, an honest comment on HN or one of the Reddit posts would mean a lot."
-- Get commitments from 3-5.
+- Do not line up friends to upvote or comment. Hacker News [asks people not to](https://news.ycombinator.com/showhn.html).
 
 **T-30min (8:00 AM PT):**
 - Coffee. Phone off notifications. Clear calendar for 4 hours.
@@ -229,7 +230,6 @@ Use `docs/promo/social-shareable-pack.md` Block 4 verbatim. Post the whole threa
 **8:30 AM PT — Post HN.**
 - Submit the Show HN.
 - Immediately post the first comment (verbatim above).
-- DM the friends: "HN is live: [link]."
 
 **9:00 AM PT — Post r/LocalLLaMA.**
 
@@ -252,12 +252,4 @@ Use `docs/promo/social-shareable-pack.md` Block 4 verbatim. Post the whole threa
 
 ## Realistic outcome
 
-With the Film Pack differentiator (which we did not have in August):
-
-- **HN:** 400-1,200 stars in 24h if it front-pages. 60-150 if it lands in "New" and stalls.
-- **r/LocalLLaMA:** 40-150 stars per top-of-hot day.
-- **r/Filmmakers + r/Cinematography:** 30-100 stars combined, plus a different-shape audience (working filmmakers, not AI engineers) who convert to newsletter/follow at higher rates.
-- **LinkedIn:** 30-100 stars from professional network.
-- **X:** 30-150 stars if the thread gets picked up by one mid-tier account.
-
-Total realistic: **500-1,500 stars in 24-48h**, plus /trending appearance if you clear ~40 in the first 12 hours.
+The earlier star forecasts here had no source and were removed. See the current plan for what to expect.

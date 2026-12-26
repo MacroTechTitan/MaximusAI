@@ -1,5 +1,7 @@
 # Awesome-list PR entries — ready to submit
 
+> **Superseded 2026-12-25 by [`launch-plan-2026-12.md`](./launch-plan-2026-12.md).** Counts and claims below are from the 49-skill release. Do not post this text as is.
+
 Below are five awesome-list PRs, each ready to paste into a fork. Submit them
 one at a time so a rejection on one doesn't cascade.
 

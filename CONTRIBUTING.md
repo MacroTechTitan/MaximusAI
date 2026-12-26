@@ -82,3 +82,7 @@ and `maximus-transaction-analyst` are good samples.
 
 By contributing, you agree that your contribution will be licensed under the
 same MIT License that covers the rest of the repository.
+
+## Plugin marketplace
+
+After adding, moving, or removing a skill outside the incubator, run `python3 scripts/build_marketplace.py` and commit the updated `.claude-plugin/marketplace.json`. `--check` exits 1 when the file is out of date.

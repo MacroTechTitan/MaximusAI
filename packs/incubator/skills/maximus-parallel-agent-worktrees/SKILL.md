@@ -17,7 +17,7 @@ Split work into tasks that genuinely do not share files, give each its own workt
 | Need | Use |
 |---|---|
 | Running several agents in parallel on one repository | this skill |
-| Containing what one agent can read, write, or reach | maximus-coding-agent-sandbox (incubator) |
+| Containing what one agent can read, write, or reach | maximus-coding-agent-sandbox (core) |
 | Breaking a feature into ordered tasks | maximus-plan-implementation |
 | Implementing one task with minimum change | maximus-build-feature |
 | Reviewing each resulting diff | maximus-code-review |

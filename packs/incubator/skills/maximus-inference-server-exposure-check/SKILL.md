@@ -21,7 +21,7 @@ Give the person who runs a local or self-hosted model server a repeatable check:
 | Building an offline local stack | maximus-slm-local-stack (core) |
 | Sizing and deploying Kimi K3 | maximus-k3-self-hosting (core) |
 | MCP servers you publish | maximus-mcp-server-exposure-check (incubator) |
-| Sandboxing coding agents | maximus-coding-agent-sandbox (incubator) |
+| Sandboxing coding agents | maximus-coding-agent-sandbox (core) |
 
 ## Core workflow
 

@@ -1,0 +1,47 @@
+{
+  "hypotheses": {
+    "new checkout page hurts conversion": 6,
+    "payment provider is declining more cards": 2,
+    "traffic mix changed": 2,
+    "tracking broke, sales are fine": 1
+  },
+  "tests": {
+    "users complain about the new page": {
+      "cost": 2,
+      "p_yes": {
+        "new checkout page hurts conversion": 0.6,
+        "payment provider is declining more cards": 0.55,
+        "traffic mix changed": 0.55,
+        "tracking broke, sales are fine": 0.55
+      }
+    },
+    "bank deposits fell as much as tracked sales": {
+      "cost": 1,
+      "p_yes": {
+        "new checkout page hurts conversion": 0.95,
+        "payment provider is declining more cards": 0.95,
+        "traffic mix changed": 0.95,
+        "tracking broke, sales are fine": 0.05
+      }
+    },
+    "drop is present on visitors still served the old page": {
+      "cost": 1,
+      "p_yes": {
+        "new checkout page hurts conversion": 0.05,
+        "payment provider is declining more cards": 0.95,
+        "traffic mix changed": 0.9,
+        "tracking broke, sales are fine": 0.8
+      }
+    },
+    "decline rate rose in the provider dashboard": {
+      "cost": 1,
+      "p_yes": {
+        "new checkout page hurts conversion": 0.1,
+        "payment provider is declining more cards": 0.95,
+        "traffic mix changed": 0.2,
+        "tracking broke, sales are fine": 0.1
+      }
+    }
+  },
+  "results": []
+}
