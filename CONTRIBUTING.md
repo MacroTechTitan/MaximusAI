@@ -51,14 +51,13 @@ Use the appropriate template:
 7. **Validate** with `agentskills validate <path-to-your-skill>/`. Frontmatter
    keys must be single-line and `metadata` must be single-line JSON — multi-line
    YAML metadata breaks OpenClaw's parser.
-8. **Open a PR** with a title in the form:
-   `Add <your-skill-name> (<current-count> → <new-count>)`
-9. **Update the README** to include your skill in the correct pillar (or pack
-   section) and bump the total count and the skills badge.
-10. **Update `docs/lovable-homepage-prompt.md`** to include a card for the
-    new skill, rotate the `NEW` tag onto it, and sync the counts in the headline
-    and SEO metadata. The live homepage is regenerated from that file.
-11. **Update the pack README** if you added a pack skill: describe it under
+8. **Open a PR** from `main` titled `Add <your-skill-name>`. Do not edit
+   `README.md`, `docs/lovable-homepage-prompt.md`, or `.claude-plugin/`; every
+   skill PR touching those files is what used to cause merge conflicts.
+9. **End the PR body with a `Catalog:` line:** skill name, pillar or pack, and a
+   one-line card text. The maintainer adds it to the catalog and counts in a
+   separate sync PR after merge.
+10. **Update the pack README** if you added a pack skill: describe it under
     `## Skills` and give the one-line `ln -sfn` enable command.
 
 ## Submitting a fix or refinement to an existing skill
@@ -83,6 +82,9 @@ and `maximus-transaction-analyst` are good samples.
 By contributing, you agree that your contribution will be licensed under the
 same MIT License that covers the rest of the repository.
 
-## Plugin marketplace
+## Catalog sync (maintainers)
 
-After adding, moving, or removing a skill outside the incubator, run `python3 scripts/build_marketplace.py` and commit the updated `.claude-plugin/marketplace.json`. `--check` exits 1 when the file is out of date.
+After skill PRs merge, open one PR that updates the README catalog and counts,
+`docs/lovable-homepage-prompt.md`, and the plugin marketplace. Run
+`python3 scripts/build_marketplace.py` to regenerate
+`.claude-plugin/marketplace.json`; `--check` exits 1 when it is out of date.

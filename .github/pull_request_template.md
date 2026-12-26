@@ -16,8 +16,8 @@
 - [ ] `SKILL.md` frontmatter passes `agentskills validate`
 - [ ] Description is under 1024 characters and double-quoted
 - [ ] Bundle includes `README.md`, `HOWTO.md` with recipes, and at least one worked example
-- [ ] I updated the root `README.md` to include the new skill and bumped the count
-- [ ] I updated `docs/lovable-homepage-prompt.md` to add a card and bump the pillar count
+- [ ] I did not edit the root `README.md`, `docs/lovable-homepage-prompt.md`, or `.claude-plugin/` (a separate sync PR does that)
+- [ ] The last section has a `Catalog:` line: skill name, pillar or pack, one-line card text
 - [ ] I added a launch blog post to `blog/` (optional but appreciated)
 
 ## If this is a fix to an existing skill
