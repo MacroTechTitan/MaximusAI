@@ -1,5 +1,7 @@
 # Repo settings checklist — do these in the GitHub UI
 
+> **Superseded 2026-12-25 by [`launch-plan-2026-12.md`](./launch-plan-2026-12.md).** Counts and claims below are from the 49-skill release. Do not post this text as is.
+
 The changes below have to be made in the GitHub web UI (they're not
 git-committable). Total time: ~10 minutes.
 

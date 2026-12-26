@@ -1,5 +1,7 @@
 # Social & blog shareable pack — 49 skills + Film Pack
 
+> **Superseded 2026-12-25 by [`launch-plan-2026-12.md`](./launch-plan-2026-12.md).** Counts and claims below are from the 49-skill release. Do not post this text as is.
+
 Copy-paste ready. Every block below is meant to be posted as-is or with one-line tweaks. Blocks are ordered by shortest → longest so you can pick by channel.
 
 - **X / Twitter** — use blocks 1-5 (short posts + full thread)
@@ -156,7 +158,7 @@ maximus.macrotechtitan.com
 ## Block 7 — LinkedIn (long, ~2,600 chars)
 
 ```
-Two years ago I stopped calling what I build "an AI model." Every AI company ships a model. The actual value in AI work isn't the intelligence — the intelligence gets cheaper every quarter. The value is the procedure. The specific gotchas a generic model would miss.
+I stopped calling what I build "an AI model." Every AI company ships a model. The actual value in AI work isn't the intelligence — the intelligence gets cheaper every quarter. The value is the procedure. The specific gotchas a generic model would miss.
 
 That's what a workhorse is. That's what Maximus is.
 
