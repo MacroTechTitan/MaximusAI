@@ -109,7 +109,8 @@
         "./packs/film/maximus-filmhub-delivery",
         "./packs/film/maximus-post-pipeline",
         "./packs/film/maximus-production-schedule",
-        "./packs/film/maximus-screenplay-format"
+        "./packs/film/maximus-screenplay-format",
+        "./packs/film/mtt-filmmaking"
       ]
     },
     {

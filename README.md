@@ -2,7 +2,7 @@
 
 # Maximus 🐴
 
-### 64 free agent skills for Claude Code, Codex, Cursor, and OpenClaw.
+### 65 free agent skills for Claude Code, Codex, Cursor, and OpenClaw.
 
 The workhorse of Macro Tech Titan.
 
@@ -14,7 +14,7 @@ Free · Open · Ungated, forever · Runs on any model, or a free local one
 [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) · [Install](#install) · [Quickstart](#quickstart) · [Agents](#agents-standalone-apps) · [For developers](#for-developers)
 
 ![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)
-![Skills](https://img.shields.io/badge/skills-64-orange?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-65-orange?style=flat-square)
 ![Pillars](https://img.shields.io/badge/pillars-4-black?style=flat-square)
 ![Free](https://img.shields.io/badge/free-forever-orange?style=flat-square)
 ![Model agnostic](https://img.shields.io/badge/model-agnostic-black?style=flat-square)
@@ -163,13 +163,13 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 **AI SEO pack (7, opt-in)** — see [`packs/ai-seo/`](./packs/ai-seo)
 - [`maximus-ai-seo-strategy`](./packs/ai-seo/maximus-ai-seo-strategy) · [`maximus-aeo-optimization`](./packs/ai-seo/maximus-aeo-optimization) · [`maximus-geo-optimization`](./packs/ai-seo/maximus-geo-optimization) · [`maximus-technical-seo`](./packs/ai-seo/maximus-technical-seo) · [`maximus-content-seo`](./packs/ai-seo/maximus-content-seo) · [`maximus-seo-audit`](./packs/ai-seo/maximus-seo-audit) · [`maximus-llm-visibility-tracking`](./packs/ai-seo/maximus-llm-visibility-tracking)
 
-**Film pack (5, opt-in)** — see [`packs/film/`](./packs/film) — for working filmmakers, feature-length only, no shorts, no AI slop
-- [`maximus-screenplay-format`](./packs/film/maximus-screenplay-format) · [`maximus-production-schedule`](./packs/film/maximus-production-schedule) · [`maximus-film-budget`](./packs/film/maximus-film-budget) · [`maximus-post-pipeline`](./packs/film/maximus-post-pipeline) · [`maximus-filmhub-delivery`](./packs/film/maximus-filmhub-delivery)
+**Film pack (6, opt-in)** — see [`packs/film/`](./packs/film) — for working filmmakers, feature-length only, no shorts, no AI slop
+- [`maximus-screenplay-format`](./packs/film/maximus-screenplay-format) · [`maximus-production-schedule`](./packs/film/maximus-production-schedule) · [`maximus-film-budget`](./packs/film/maximus-film-budget) · [`maximus-post-pipeline`](./packs/film/maximus-post-pipeline) · [`maximus-filmhub-delivery`](./packs/film/maximus-filmhub-delivery) · [`mtt-filmmaking`](./packs/film/mtt-filmmaking)
 
 **Private securities pack (1, opt-in)** — see [`packs/privsec/`](./packs/privsec)
 - [`find-shareholders`](./packs/privsec/skills/find-shareholders) — given a company, find its shareholders and investors from public funding data, enrich contacts, and queue personalized outreach for human approval. Never sends on its own.
 
-**Total: 64 skills** — 48 core, 16 in opt-in packs.
+**Total: 65 skills** — 48 core, 17 in opt-in packs.
 
 **Incubator (experimental, opt-in, not counted)** — see [`packs/incubator/`](./packs/incubator). Up to two machine-drafted skills a week (Wednesdays) from current AI trends, auto-merged into the incubator only, following [`SCOUT.md`](./packs/incubator/SCOUT.md). Nothing reaches core without a human-reviewed promotion PR.
 
