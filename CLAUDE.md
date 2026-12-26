@@ -146,6 +146,28 @@ and follow it. It is the standing execution contract for that setup:
 - Cursor approvals and Claude Code permissions are separate layers. Neither one
   makes a destructive action safe; they only reduce confirmation prompts.
 
+## Who does what
+
+Two agents work on this repo. The split keeps them out of each other's files.
+
+| Lane | Owner | Files and systems |
+|---|---|---|
+| Skills | Perplexity Computer | `skills/<name>/`, `packs/*/` skill folders and pack READMEs, `packs/incubator/`, `blog/`, `docs/promo/` |
+| Plumbing | Claude Code | `.github/`, `scripts/`, `install.sh`, `.claude-plugin/`, `config/`, releases, repo settings, the Lovable site |
+| Shared files | Claude Code | `README.md` catalog and counts, `CONTRIBUTING.md`, `docs/lovable-homepage-prompt.md` |
+| Approval | The human | Every merge to `main`, every publish, every public post. One exception: the weekly scout merges its own incubator PRs. |
+
+- **A skill PR never edits a shared file.** It ends with a `Catalog:` line in the
+  PR body giving the skill name, its pillar or pack, and a one-line card text.
+- **After skill PRs merge, plumbing opens one sync PR** that updates the catalog,
+  counts, marketplace file, and homepage prompt together.
+- **Branch from `main`.** Do not stack PRs on one another.
+- If a task needs a file in the other lane, say so in the PR and leave the edit to
+  that lane.
+
+Open plumbing work is in
+[`docs/handoffs/claude-plumbing.md`](./docs/handoffs/claude-plumbing.md).
+
 ## When in doubt
 
 Ask whether the change serves a **human driving the work**. If it adds capability,
