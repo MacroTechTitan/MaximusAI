@@ -12,7 +12,7 @@ Free · Open · Ungated, forever · Runs on any model, or a free local one
 [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) · [Quickstart](#quickstart) · [Agents](#agents-standalone-apps) · [For developers](#for-developers)
 
 ![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)
-![Skills](https://img.shields.io/badge/skills-62-orange?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-63-orange?style=flat-square)
 ![Pillars](https://img.shields.io/badge/pillars-4-black?style=flat-square)
 ![Free](https://img.shields.io/badge/free-forever-orange?style=flat-square)
 ![Model agnostic](https://img.shields.io/badge/model-agnostic-black?style=flat-square)
@@ -116,8 +116,9 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 - [`maximus-contact-intelligence`](./skills/maximus-contact-intelligence) — find the most likely professional business email from a LinkedIn URL, with pattern discovery, verification, and confidence scoring. Never labels a guess as verified.
 - [`maximus-transaction-analyst`](./skills/maximus-transaction-analyst) — turn a dense deal folder (emails, term sheets, closing docs, wires) into a two-page executive transaction memo. Reconstructs chronology, reconciles numbers, separates facts from allegations, and names what's still unresolved. Never fills factual gaps with outside knowledge.
 
-**Dev workflow pack (2, opt-in)** — see [`packs/devops/`](./packs/devops)
+**Dev workflow pack (3, opt-in)** — see [`packs/devops/`](./packs/devops)
 - [`mtt-claude-cursor`](./packs/devops/skills/mtt-claude-cursor) — the operating model for development driven by Claude Code inside Cursor: launch flags, a continuous-execution rule that pre-authorizes routine reversible in-repo work, interrupted-session recovery from git state, and approval-prompt triage across the two permission layers. Project-specific by design, so it lives in a pack.
+- [`mtt-build-right`](./packs/devops/skills/mtt-build-right) — the quality gate for every Macro Tech Titan build, fix or hand-off: never invent data, reproduce before fixing, reconcile counts end to end, run the real user flow before hand-off. Project-specific by design, so it lives in a pack.
 - [`maximus-mcp-stateless-migration`](./packs/devops/skills/maximus-mcp-stateless-migration) — move an MCP server to the 2026-07-28 stateless spec: handles instead of sessions, MRTR instead of server-initiated requests, cache fields, header and error-code changes, dual-era rollout and two-era regression tests. Serves one migration window; review for retirement by 2027-07-28.
 
 **AI SEO pack (7, opt-in)** — see [`packs/ai-seo/`](./packs/ai-seo)
@@ -129,7 +130,7 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 **Private securities pack (1, opt-in)** — see [`packs/privsec/`](./packs/privsec)
 - [`find-shareholders`](./packs/privsec/skills/find-shareholders) — given a company, find its shareholders and investors from public funding data, enrich contacts, and queue personalized outreach for human approval. Never sends on its own.
 
-**Total: 62 skills** — 47 core, 15 in opt-in packs.
+**Total: 63 skills** — 47 core, 16 in opt-in packs.
 
 **Incubator (experimental, opt-in, not counted)** — see [`packs/incubator/`](./packs/incubator). Up to two machine-drafted skills a week (Wednesdays) from current AI trends, auto-merged into the incubator only, following [`SCOUT.md`](./packs/incubator/SCOUT.md). Nothing reaches core without a human-reviewed promotion PR.
 
