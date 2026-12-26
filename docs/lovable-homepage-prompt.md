@@ -5,7 +5,7 @@ its blocks into Lovable.
 
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
-**Total skills:** 65 across 4 pillars + 4 opt-in packs (48 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 6 in `packs/film/`, 1 in `packs/privsec/`)
+**Total skills:** 67 across 4 pillars + 4 opt-in packs (50 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 6 in `packs/film/`, 1 in `packs/privsec/`)
 **Last updated:** 2026-12-26
 
 ## How to use this file
@@ -30,22 +30,22 @@ file.
 ## Block 1 — homepage
 
 ```
-Update the MaximusAI homepage to feature the full 65-skill Maximus suite across
+Update the MaximusAI homepage to feature the full 67-skill Maximus suite across
 4 pillars and 4 opt-in packs. Match the existing visual language exactly — do
 not redesign, do not introduce new fonts, colors, gradients, or layouts. This
 prompt describes the desired end state of the page; bring the page to it.
 
 ## Counts, headline, and SEO
 
-- Suite headline: "65 skills. 4 pillars. 4 packs. One workhorse."
+- Suite headline: "67 skills. 4 pillars. 4 packs. One workhorse."
 - Subhead: "Each skill is a self-contained instruction set an AI agent loads on
   demand. No dead weight, no hand-waving. Built for engineers, founders,
   scientists, and working filmmakers."
-- Update every hero, nav, badge, and footer instance of the skill count to 65. The
-  current page reads 59, which is out of date; the correct number is 65.
-- Title tag and Open Graph title: "MaximusAI — 65 skills for AI-native engineers
+- Update every hero, nav, badge, and footer instance of the skill count to 67. The
+  current page reads 59, which is out of date; the correct number is 67.
+- Title tag and Open Graph title: "MaximusAI — 67 skills for AI-native engineers
   and working filmmakers"
-- Meta and Open Graph description: "A suite of 65 AI agent skills across
+- Meta and Open Graph description: "A suite of 67 AI agent skills across
   engineering, AI, local models, research, people-finding, SEO, private
   securities, and feature-film production.
   Built for engineers, founders, scientists, and working filmmakers."
@@ -63,7 +63,7 @@ Those are dated records.
   premise, keep rival explanations, run the test that separates them, verify
   outside the model, stop on a rule.
 
-## Pillar 2: Build & Ship (11 skills)
+## Pillar 2: Build & Ship (13 skills)
 
 - maximus-design-spec — Write a software design spec before code.
 - maximus-plan-implementation — Break an approved design into a minimum-change plan.
@@ -76,6 +76,8 @@ Those are dated records.
 - maximus-python-scientific — Reproducible pipelines: pinned deps, fixed seeds.
 - maximus-replit-handoff-pro — Production handoffs between Computer and Replit Agent.
 - maximus-platform-baseline — Launch floor for AI-built platforms: env vars, edge, headers, real 404s, SEO URLs, notifications, footer, monitoring.
+- maximus-secret-leak-response — Find leaked keys in a repo's history and files, revoke in the right order, and block the next one.
+- maximus-performance-tuning — Find where the time goes, change one thing, and prove it got faster.
 
 ## Pillar 3: AI Engineering (25 skills)
 
@@ -253,7 +255,7 @@ the existing muted body-text style, visually quieter than the pack sections.
 
 Heading: "Incubator — experimental"
 Text: "Machine-drafted skills from a weekly scout that tracks what is trending
-in AI. Off by default and not counted in the 65.
+in AI. Off by default and not counted in the 67.
 Treat them as drafts: nothing reaches the core suite without a human-reviewed
 promotion PR."
 Link: "Browse the incubator" →
@@ -374,8 +376,8 @@ https://github.com/MacroTechTitan/MaximusAI/blob/main/docs/portfolio.md
 
 After this update, exactly five cards on the entire page carry a NEW badge:
 
-1. maximus-coding-agent-sandbox
-2. maximus-local-decision-models
+1. maximus-secret-leak-response
+2. maximus-performance-tuning
 3. maximus-platform-baseline
 4. mtt-build-right
 5. maximus-problem-solving
@@ -557,13 +559,13 @@ contrast and keyboard navigation.
 
 ## After pasting — verify
 
-1. Headline reads 65; no stray older count (including 63, 62, 61, 59, 57, or 55) outside blog excerpts.
-2. Pillar 1 shows 2 cards, Pillar 2 shows 11 cards, Pillar 3 shows 25 cards, Pillar 4 shows 10, the Dev Workflow Pack shows 3.
+1. Headline reads 67; no stray older count (including 63, 62, 61, 59, 57, or 55) outside blog excerpts.
+2. Pillar 1 shows 2 cards, Pillar 2 shows 13 cards, Pillar 3 shows 25 cards, Pillar 4 shows 10, the Dev Workflow Pack shows 3.
 3. Exactly five NEW badges on the whole page.
 4. All four pack sections use the same opt-in styling, not a new design.
 5. `/blog` lists thirteen posts and every post route renders.
 6. The incubator appears only as a short text note below the Private
-   Securities Pack, with no skill cards, and every count still reads 65.
+   Securities Pack, with no skill cards, and every count still reads 67.
 7. A Portfolio section titled "Built by Macro Tech Titan" sits above the
    "Try the workhorse." CTA with eight panels in the listed order. Each primary
    button opens its product site; only WindowZen and DevOS show "View source".
@@ -583,6 +585,7 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
+| 2026-12-26 | 67 | `maximus-secret-leak-response` and `maximus-performance-tuning` (Pillar 2 → 13); NEW badges move to these two from the 2026-12-03 promotions; no blog post. Includes the unpublished 64 and 65 releases. | pending |
 | 2026-12-26 | 65 | `mtt-filmmaking` (Film Pack → 6); NEW badges unchanged; no blog post. Counts in this file and the README are now written by `scripts/sync_counts.py`. | pending |
 | 2026-12-25 | 64 | `maximus-problem-solving` (Pillar 1 → 2); fifth NEW badge; blog post #13. Includes the unpasted 61, 62 and 63 releases, so one paste of both blocks brings the site current. | accepted into Lovable main 2026-12-26 (draft `drft_01mas6nstke82szmazddedjv4c`); not yet published |
 | 2026-12-25 | 63 | `mtt-build-right` (Dev Workflow Pack → 3); fourth NEW badge; no blog post. Includes the unpasted 61 and 62 releases. | pending |
