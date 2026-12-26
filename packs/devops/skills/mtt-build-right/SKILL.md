@@ -1,6 +1,6 @@
 ---
 name: mtt-build-right
-description: Quality gate for every Macro Tech Titan build, import, fix or hand-off (Deal Match, FilmStack, OptimaQuant, PST, AI Connect, DevOS): no invented data, reproduce before fixing, reconcile counts, test the real flow before hand-off.
+description: "Quality gate for every Macro Tech Titan build, import, fix or hand-off (Deal Match, FilmStack, OptimaQuant, PST, AI Connect, DevOS): no invented data, reproduce before fixing, reconcile counts, test the real flow before hand-off."
 metadata: { "openclaw": { "emoji": "✅", "pillar": "build", "source": "mtt" } }
 ---
 
