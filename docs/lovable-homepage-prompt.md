@@ -6,7 +6,7 @@ its blocks into Lovable.
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
 **Total skills:** 62 across 4 pillars + 4 opt-in packs (47 in `skills/`, 7 in `packs/ai-seo/`, 2 in `packs/devops/`, 5 in `packs/film/`, 1 in `packs/privsec/`)
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-25
 
 ## How to use this file
 
@@ -42,7 +42,7 @@ prompt describes the desired end state of the page; bring the page to it.
   demand. No dead weight, no hand-waving. Built for engineers, founders,
   scientists, and working filmmakers."
 - Update every hero, nav, badge, and footer instance of the skill count to 62. The
-  current page reads 57, which is out of date; the correct number is 62.
+  current page reads 59, which is out of date; the correct number is 62.
 - Title tag and Open Graph title: "MaximusAI — 62 skills for AI-native engineers
   and working filmmakers"
 - Meta and Open Graph description: "A suite of 62 AI agent skills across
@@ -252,6 +252,106 @@ https://github.com/MacroTechTitan/MaximusAI/tree/main/packs/incubator
 Do not list individual incubator skills on the page. They change weekly
 and are retired after 60 days if not promoted.
 
+## Portfolio — Built by Macro Tech Titan
+
+Directly below the Incubator note and above the "Try the workhorse." CTA, add a
+Portfolio section with anchor id `portfolio`. It is not a skill pack: no skill
+counts, no NEW badges, and it does not change any skill number on the page.
+
+Section heading: "Built by Macro Tech Titan"
+Section subhead: "The team behind Maximus ships these products. Each one is
+live on its own site."
+
+Render each product below as its own CTA panel, in this order. Two panels per
+row on desktop, one per row on mobile, with equal heights in a row. Reuse the
+existing card or CTA panel styling; no new colors, fonts or gradients. Each
+panel shows, top to bottom: product name, a small status chip, the tagline in
+bold, the body, a short "Where AI fits" line in muted text, then the buttons.
+Primary button opens the site in a new tab. Show a secondary "View source"
+button only where one is listed below. Use the exact text given; do not add
+features, metrics, testimonials or AI claims that are not written here.
+
+1. OptimaQuant — chip "Live · Free account"
+   Tagline: "Real trading signals, free to follow."
+   Body: "A marketplace for free and paid trading signal programs, delivered by
+   email and in-platform, plus Earnings Radar: an upcoming-earnings calendar
+   with countdowns, a watchlist and a weekly digest."
+   Where AI fits: "AI is a tool we use, not the product. AI strategy-drafting
+   tools are in development."
+   Button: "Create free account" → https://optimaquant.com
+
+2. Deal Match AI — chip "Live · Request access"
+   Tagline: "AI-powered deal flow and investor matching."
+   Body: "Organize deal flow, qualify fit and surface the strongest investor or
+   buyer matches, with multi-provider contact enrichment, built-in SEC data and
+   two-way CRM sync."
+   Where AI fits: "Prospect discovery across 10 segments and purpose-built
+   agents that find LPs, CRE buyers, SaaS acquirers and counterparties, with
+   human judgment kept in the loop."
+   Button: "Get access" → https://dealmatch.macrotechtitan.com
+
+3. TitanShield — chip "Free"
+   Tagline: "Free cybersecurity audit and implementation."
+   Body: "Live threat intelligence from CISA KEV, FIRST EPSS and abuse.ch,
+   plain-English explanations of scan findings, free website monitoring and
+   physical security guidance. Everything runs on your own machine."
+   Where AI fits: "A self-audit kit of Claude Code skills and an MCP server
+   that proposes fixes as pull requests you review. Coming soon."
+   Button: "Run a free audit" → https://shield.macrotechtitan.com
+
+4. WindowZen Optimizer — chip "Free · Windows"
+   Tagline: "Clean, reclaim and secure your Windows PC."
+   Body: "A free, code-signed desktop app: deep clean, large and duplicate
+   files, a reversible startup manager and a read-only security report. Every
+   removal goes to the Recycle Bin behind a System Restore point."
+   Where AI fits: "Reclaims space from AI and dev caches: HuggingFace, Ollama,
+   pip, npm and Docker."
+   Buttons: "Download free" → https://windowzen.macrotechtitan.com and
+   "View source" → https://github.com/MacroTechTitan/WindowZenOptimization
+
+5. TelePath OS — chip "Beta · Free"
+   Tagline: "Private communication built for an AI-first world."
+   Body: "End-to-end encrypted messaging, encrypted file exchange and group
+   chat, a free @username, and multi-device sign-in with device revocation."
+   Where AI fits: "Intelligence designed into the communication layer. Agent
+   collaboration is coming next."
+   Button: "Sign up free" → https://telepath-os.com
+
+6. ExoTrade — chip "Beta · Phase 1"
+   Tagline: "Build opportunities beyond familiar boundaries."
+   Body: "A technology exchange where traders, researchers and investors create
+   projects and contribute capital, technology and research, operated through
+   the Institute for Scientific Integrity and Legal Policy. Phase 1 collects
+   nonbinding applications; no funds are accepted."
+   Where AI fits: omit this line for ExoTrade.
+   Button: "Submit interest" → https://exotrade.org
+
+7. DevOS — chip "Preview"
+   Tagline: "Build better software before you write code."
+   Body: "A guided product interview becomes a scored architecture, a full
+   blueprint and a permanent Decision Ledger of every choice and reason. Checks
+   and review gate every change before it merges."
+   Where AI fits: "AI connects. DevOS governs. Claude, Codex and future agents
+   each get bounded work behind one adapter."
+   Buttons: "See the live demo" → https://devos.macrotechtitan.com and
+   "View source" → https://github.com/MacroTechTitan/devos-docs
+
+8. Anything — chip "Live"
+   Tagline: "Build anything. From idea to market."
+   Body: "Turn physical product ideas into designs, prototypes, 3D prints,
+   products and retail opportunities, with verified experts, a print network,
+   a marketplace and manufacturing pathways."
+   Where AI fits: "Anything AI turns a plain-language idea into a structured,
+   printable design brief."
+   Button: "Build anything" → https://anything.macrotechtitan.com
+
+Below the eight panels, one muted line of links:
+"Open source from Macro Tech Titan:" AI-Connect →
+https://github.com/MacroTechTitan/AI-Connect · disclosure-ark →
+https://github.com/MacroTechTitan/disclosure-ark · OmniLang →
+https://github.com/MacroTechTitan/OmniLang · "All projects" →
+https://github.com/MacroTechTitan/MaximusAI/blob/main/docs/portfolio.md
+
 ## Card links
 
 - Core skills: https://github.com/MacroTechTitan/MaximusAI/tree/main/skills/<skill-name>
@@ -278,6 +378,7 @@ Full-width CTA below the pillars:
   and "Read the latest post" → /blog/platform-baseline
 
 "Blog" appears in the main nav (the page itself comes from the second prompt).
+"Portfolio" appears in the main nav and scrolls to #portfolio.
 
 Match brand colors and typography. Do not introduce new fonts, gradients, or
 design directions. Preserve WCAG AA contrast and keyboard navigation.
@@ -442,6 +543,10 @@ contrast and keyboard navigation.
 5. `/blog` lists twelve posts and every post route renders.
 6. The incubator appears only as a short text note below the Private
    Securities Pack, with no skill cards, and every count still reads 62.
+7. A Portfolio section titled "Built by Macro Tech Titan" sits above the
+   "Try the workhorse." CTA with eight panels in the listed order. Each primary
+   button opens its product site; only WindowZen and DevOS show "View source".
+   "Portfolio" in the nav scrolls to it.
 
 Check the raw HTML, not only a fetch or preview service. On 2026-09-30 a fetch
 service returned a stale 42-skill copy while the live HTML was already current.
@@ -458,8 +563,9 @@ Newest first. The blocks above always reflect the newest row.
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
 | 2026-12-12 | 62 | `maximus-platform-baseline` (Pillar 2 → 11); NEW badges on the two 2026-12-03 promotions plus this one, since none has reached the site; blog post #12. Includes the unpasted 61 release. | pending |
-| 2026-12-03 | 61 | Incubator promotions: `maximus-coding-agent-sandbox` and `maximus-local-decision-models` (Pillar 3 → 25); NEW badges moved to those two; blog post #11. Supersedes the unpasted 59 release. | pending |
-| 2026-11-30 | 59 | First incubator promotions: `maximus-agent-access-review` (Pillar 3 → 23), `maximus-mcp-stateless-migration` (Dev Workflow Pack → 2); NEW badges moved to those two; blog post #10 | superseded by the 2026-12-03 release (never pasted; live site still read 57 on 2026-12-03) |
+| 2026-12-03 | 61 | Incubator promotions: `maximus-coding-agent-sandbox` and `maximus-local-decision-models` (Pillar 3 → 25); NEW badges moved to those two; blog post #11. | pending |
+| 2026-12-13 | 59 | Portfolio section: eight Macro Tech Titan product CTA panels and an open-source link line; "Portfolio" nav link; verify check #7 | yes — confirmed 2026-12-25 (raw HTML: "Built by Macro Tech Titan", `id="portfolio"`) |
+| 2026-11-30 | 59 | First incubator promotions: `maximus-agent-access-review` (Pillar 3 → 23), `maximus-mcp-stateless-migration` (Dev Workflow Pack → 2); NEW badges moved to those two; blog post #10 | homepage yes — confirmed 2026-12-25 (raw HTML); blog block no — `/blog` does not list post #10 |
 | 2026-10-08 | 57 | Incubator note added below the packs (experimental, not counted, no cards); verify check #6 | yes — confirmed 2026-10-20 (raw HTML: "Incubator — experimental" note links packs/incubator, no incubator cards, counts 57) |
 | 2026-09-30 | 57 | Five local-model skills (Pillar 3 → 22); Private Securities Pack counted (+1); AI SEO reframed as a pack (4 pillars, 4 packs); all descriptions trimmed; blog post #9 | yes — confirmed 2026-10-06 (raw HTML: headline 57, 57 skill cards, 9 posts) |
 | 2026-09-22 | 51 | `maximus-slm-local-stack` + `maximus-local-research-assistant` (Pillar 3 → 17), blog post #8 | yes — confirmed 2026-09-30 (headline miscounted as 55) |
@@ -470,6 +576,8 @@ Newest first. The blocks above always reflect the newest row.
 | 2026-07-29 | 39 | Two Kimi K3 skills | yes |
 | 2026-07-23 | 37 | `maximus-contact-intelligence` | yes |
 | 2026-07-20 | 36 | Launch | yes |
+
+**Site state as of 2026-12-25 (raw HTML):** headline, title, and OG read 59; the two 59-release cards carry the only NEW badges; the Portfolio section and incubator note are live. Still missing: `/blog/first-incubator-promotions` is not listed on `/blog`, and "Read the latest post" still links to `/blog/local-model-skills`. Block 2 needs pasting.
 
 **Site state as of 2026-10-06 (raw HTML):** headline "57 skills. 4 pillars. 4 packs. One workhorse.", title/OG at 57, all 57 skill names present including the five local-model skills, `/blog` lists all nine posts, post routes return 200. NEW badges could not be confirmed from raw HTML; check visually.
 
@@ -496,5 +604,5 @@ than trusting this table.
 7. If the skill lives in a pack, update that pack's README under `## Skills`
    with the one-line `ln -sfn` enable command.
 8. Add the post to `blog/` and to the README blog index.
-9. Paste both blocks into Lovable, verify against the six checks above, then set
+9. Paste both blocks into Lovable, verify against the seven checks above, then set
    the changelog row to the paste date.
