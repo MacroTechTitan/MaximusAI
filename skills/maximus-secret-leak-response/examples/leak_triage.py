@@ -71,7 +71,7 @@ def triage(repo, scanner):
         pushed = any(git(root, "branch", "-r", "--contains", c) for c in shas)
         ignored = [p for p, _ in f["files"] if git(root, "check-ignore", p)]
         if pushed:
-            action = "PUSHED: treat as stolen, revoke now"
+            action = "PUSHED: read the line; if the value is real, treat it as stolen and revoke now"
         elif shas:
             action = "COMMITTED, not on a known remote branch: remove before pushing, revoke if in doubt"
         elif len(ignored) == len(f["files"]):
@@ -107,7 +107,7 @@ def main():
             print(f"   history: {p} @ {c}")
         for p in r["files"]:
             print(f"   on disk: {p}")
-    print("\nPattern matching only. Passwords and connection strings are often missed; search for those by hand.")
+    print("\nPattern matching only. Test values and placeholders get flagged too. Passwords and connection strings are often missed; search for those by hand.")
     print("'Pushed' uses the remote branches this clone knows about. Run 'git fetch --all' first.")
     return 1 if results else 0
 
