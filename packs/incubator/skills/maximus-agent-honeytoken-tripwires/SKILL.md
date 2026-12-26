@@ -18,7 +18,7 @@ Give your agents' own environment a cheap, high-confidence compromise signal tha
 |---|---|
 | Decoys inside your own agents' environment to detect hijack or escape | this skill |
 | Proving monitors and alert routes still fire (canary events) | maximus-agent-oversight-integrity (incubator) |
-| Isolating the agent in a sandbox in the first place | maximus-coding-agent-sandbox (incubator) |
+| Isolating the agent in a sandbox in the first place | maximus-coding-agent-sandbox (core) |
 | What credentials and tools the agent can reach | maximus-agent-access-review (core) |
 | Responding once a tripwire fires | maximus-agent-incident-response (incubator) |
 | Prompt-injection defenses in the app layer | maximus-ai-safety-governance (core) |
