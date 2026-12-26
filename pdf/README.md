@@ -39,6 +39,7 @@ To open local `file://` PDFs with it, turn on "Allow access to file URLs" in the
 ## How it works
 
 - **Engine:** [PDF.js](https://github.com/mozilla/pdf.js) (`pdfjs-dist`), unmodified. Rendering runs in a Web Worker.
+- **Security:** JavaScript inside PDFs never runs: the viewer has no pdf.js scripting manager, and the built page carries a Content-Security-Policy (`vite.config.ts`) that only allows the app's own script files.
 - **Printing:** the on-screen viewer only renders visible pages, so `src/print.ts` renders each page to an image at print resolution, sets `@page` to the first page's size and calls `window.print()`. Images are freed on `afterprint`.
 - **Extension:** `extension/background.js` installs two `declarativeNetRequest` redirect rules (URL ends in `.pdf`; response `Content-Type: application/pdf`) that send top-level PDF loads to the bundled viewer as `index.html?file=<url>`. The viewer fetches the PDF itself and renders it locally.
 
