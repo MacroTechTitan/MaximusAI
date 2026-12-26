@@ -1,6 +1,6 @@
 # Maximus Film Pack
 
-A 5-skill opt-in pack for **working filmmakers** — screenwriters, producers, line producers, post supervisors, and self-distributing directors of feature-length films. Console-first, CLI-friendly, industry-standard formats. No shorts. No AI slop. No generative video. No hand-waving.
+A 6-skill opt-in pack for **working filmmakers** — screenwriters, producers, line producers, post supervisors, and self-distributing directors of feature-length films. Console-first, CLI-friendly, industry-standard formats. No shorts. No AI slop: generative image, video and voice tools are used only under the filmmaker's direction, anchored to approved references. No hand-waving.
 
 The pack encodes the procedures a working feature-film team runs from screenplay through delivery — the parts a generic LLM would either fake, over-simplify, or drown in Hollywood cliche.
 
@@ -13,6 +13,7 @@ The pack encodes the procedures a working feature-film team runs from screenplay
 | [`maximus-film-budget`](./maximus-film-budget) | Line-item feature-film budget templating with standard AICP/AMPTP account-code structure (2100-4700 series). Above-the-line vs below-the-line. Contingency, completion-bond, fringe, and payroll-handling math. Outputs CSV/XLSX for Movie Magic Budgeting round-trip. |
 | [`maximus-post-pipeline`](./maximus-post-pipeline) | The technical spine of post-production. Dailies workflow, offline/online resolution, EDL/AAF/XML round-trip between NLE and color/sound, ACES vs Rec.709 color pipeline decisions, DCP prep, and a deliverables matrix for streamer/festival/broadcast specs. |
 | [`maximus-filmhub-delivery`](./maximus-filmhub-delivery) | Prepare, validate, and troubleshoot feature-film delivery masters for Filmhub (and any downstream aggregator). FFprobe-first diagnosis, remux-don't-re-encode discipline, attached-thumbnail cleanup, WSP/OBA compliance flag for securities-industry filmmakers. Based on a proven Ghosted 4K delivery profile. |
+| [`mtt-filmmaking`](./mtt-filmmaking) | Direct a film from treatment to delivery with AI-assisted production: production record and master register, sequence breakdowns, plate-anchored shot briefs and copy-ready prompts, sound as a production asset, tool choice per shot (Midjourney, Venice, Higgsfield, Runway, Dzine, ElevenLabs, Filmora, FilmStack), take tracking, media recovery and handoffs. Film-specific rules go in per-project profiles under `references/`. |
 
 ## How the skills fit together
 
