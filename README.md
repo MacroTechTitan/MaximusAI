@@ -249,6 +249,18 @@ re-implementing. The design and rules for each live in
 cd packages/domain-verification && npm install && npm test
 ```
 
+## Free tools
+
+Standalone apps anyone can install, free and ungated.
+
+| Tool | What it is | Pattern |
+|---|---|---|
+| [Maximus PDF](./pdf) | A simple PDF viewer that prints. Installable web app and Chrome extension from one codebase; files never leave the device. | [Multi-Shell Distribution](https://docs.devos.macrotechtitan.com/architecture/multi-shell-distribution) |
+
+```bash
+cd pdf && npm install && npm run test:e2e
+```
+
 ---
 
 ## Why it's free — honestly
@@ -274,8 +286,9 @@ MaximusAI/
 ├── CLAUDE.md      build brief for agent-driven development
 ├── agents/        standalone deployable agent apps
 │   └── <name>/    self-contained project (client + server)
-└── packages/      framework-agnostic shared libraries (TypeScript)
-    └── <name>/    one package per reusable pattern
+├── packages/      framework-agnostic shared libraries (TypeScript)
+│   └── <name>/    one package per reusable pattern
+└── pdf/           Maximus PDF — free PDF viewer (web app + Chrome extension)
 ```
 
 The workhorse **core is generic** — it knows nothing about any specific project.

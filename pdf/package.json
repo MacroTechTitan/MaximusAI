@@ -1,0 +1,26 @@
+{
+  "name": "maximus-pdf",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Maximus PDF: a free, simple PDF viewer that prints. Files never leave your device.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:extension": "tsc --noEmit && vite build --mode extension && node scripts/pack-extension.mjs",
+    "preview": "vite preview --port 4180 --strictPort",
+    "test:e2e": "npm run build:extension && playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.7.284"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.12",
+    "pdf-lib": "^1.17.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
