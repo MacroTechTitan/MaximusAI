@@ -135,6 +135,12 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 
 | Skill | What it does |
 |---|---|
+| [`maximus-agent-skill-vetting`](./packs/incubator/skills/maximus-agent-skill-vetting) | Vet third-party agent skills before install and on every change: run-this-script instructions, root agent files, vendored or unpinned deps, encoded payloads, pinned bundle hash |
+| [`maximus-agent-honeytoken-tripwires`](./packs/incubator/skills/maximus-agent-honeytoken-tripwires) | Plant honeytokens and decoy tools where agents must never go: per-session tokens, stop vs alert, clean-run false-alarm checks, rotation, self-DoS limits |
+| [`maximus-skill-regression-eval`](./packs/incubator/skills/maximus-skill-regression-eval) | Regression-test agent skills when the skill, model, harness, or tool API changes: trigger and near-miss cases, baseline arm, process checks, repeated runs, promote gate |
+| [`maximus-agent-test-verification`](./packs/incubator/skills/maximus-agent-test-verification) | Check whether agent-written tests verify anything: hidden acceptance tests, mutation gates instead of coverage, assertion-strength scans, held-out repair loops |
+| [`maximus-agent-failure-trace-review`](./packs/incubator/skills/maximus-agent-failure-trace-review) | Review failed agent runs from traces: harness check, origin, abandonment and visibility steps, ignored evidence, failure residue, matching control |
+| [`maximus-inference-server-exposure-check`](./packs/incubator/skills/maximus-inference-server-exposure-check) | Audit self-hosted Ollama, vLLM, and LiteLLM servers as a scanner sees them: open routes, management routes, auth in front, outbound reach, patch level |
 | [`maximus-agent-review-queue`](./packs/incubator/skills/maximus-agent-review-queue) | Keep review from becoming the bottleneck with agent PRs: queue metrics by author type, in-flight caps, evidence before review, wider approval paths |
 | [`maximus-mcp-server-exposure-check`](./packs/incubator/skills/maximus-mcp-server-exposure-check) | Audit an MCP server you run as an anonymous client sees it: open tool lists, sign-in metadata, token audience, SDK fixes, honest tool metadata |
 | [`maximus-agent-safe-write-tools`](./packs/incubator/skills/maximus-agent-safe-write-tools) | Lookup and write tools that cannot quietly act on the wrong record: list competing matches, require a user-supplied key, test with duplicates |
