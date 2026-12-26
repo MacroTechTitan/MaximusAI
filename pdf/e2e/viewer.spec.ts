@@ -152,17 +152,22 @@ test("JavaScript inside a PDF doesn't run", async ({ page }) => {
 
 test("the page's CSP blocks injected script", async ({ page }) => {
   await page.goto("/");
-  const result = await page.evaluate(() => {
+  const result = await page.evaluate(async () => {
     const w = window as unknown as { __injected?: boolean };
     const s = document.createElement("script");
     s.textContent = "window.__injected = true";
     document.body.append(s);
-    let evalBlocked = false;
-    try {
-      new Function("return 1")();
-    } catch {
-      evalBlocked = true;
-    }
+    // From a timer, because code DevTools evaluates directly may bypass the CSP.
+    const evalBlocked = await new Promise<boolean>((resolve) =>
+      setTimeout(() => {
+        try {
+          new Function("return 1")();
+          resolve(false);
+        } catch {
+          resolve(true);
+        }
+      }),
+    );
     return { inlineRan: w.__injected === true, evalBlocked };
   });
   expect(result).toEqual({ inlineRan: false, evalBlocked: true });
