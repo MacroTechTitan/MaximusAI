@@ -23,8 +23,8 @@ default** — Maximus core stays generic; you opt into packs.
   import, fix or hand-off: never invent data, URLs or counts; reproduce a bug
   before fixing it; parse the real file and reconcile counts end to end; run
   the real user flow in Playwright before hand-off; and report root cause, PR,
-  proof, live status and one next step. Mirrors the DevOS constitution page
-  [Build Right](https://docs.devos.macrotechtitan.com/constitution/build-right).
+  proof, live status and one next step. The DevOS constitution carries the same
+  rules ([proposed in devos-docs #16](https://github.com/MacroTechTitan/devos-docs/pull/16)).
 
   Project-specific (it names MTT products and the operator's standing rules),
   so it lives in this pack, not in core.
