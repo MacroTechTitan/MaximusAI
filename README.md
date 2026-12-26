@@ -12,7 +12,7 @@ Free · Open · Ungated, forever · Runs on any model, or a free local one
 [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) · [Quickstart](#quickstart) · [Agents](#agents-standalone-apps) · [For developers](#for-developers)
 
 ![License](https://img.shields.io/badge/license-MIT-black?style=flat-square)
-![Skills](https://img.shields.io/badge/skills-63-orange?style=flat-square)
+![Skills](https://img.shields.io/badge/skills-64-orange?style=flat-square)
 ![Pillars](https://img.shields.io/badge/pillars-4-black?style=flat-square)
 ![Free](https://img.shields.io/badge/free-forever-orange?style=flat-square)
 ![Model agnostic](https://img.shields.io/badge/model-agnostic-black?style=flat-square)
@@ -95,8 +95,9 @@ sense of humor, and allergic to hand-waving.
 
 The kit ships with skills organized by pillar. Each is a self-contained folder under `skills/` (or `packs/` for opt-in bundles). Skills load only when their triggers match, so you carry no dead weight.
 
-**Cognitive OS**
+**Cognitive OS (2)**
 - [`maximus-brain`](./skills/maximus-brain) — cognitive operating system: think-before-act, memory hygiene, depth-adaptive execution.
+- [`maximus-problem-solving`](./skills/maximus-problem-solving) — for hard, ambiguous, or stuck problems: check the premise, keep rival explanations, run the test that separates them, verify outside the model, stop on a rule. Ships a script that ranks the next test.
 
 **Build & ship (11)**
 - [`maximus-design-spec`](./skills/maximus-design-spec) · [`maximus-plan-implementation`](./skills/maximus-plan-implementation) · [`maximus-build-feature`](./skills/maximus-build-feature) · [`maximus-code-review`](./skills/maximus-code-review) · [`maximus-debug-incident`](./skills/maximus-debug-incident) · [`maximus-eval-and-test`](./skills/maximus-eval-and-test) · [`maximus-devops-ship`](./skills/maximus-devops-ship) · [`maximus-fintech-payments`](./skills/maximus-fintech-payments) · [`maximus-python-scientific`](./skills/maximus-python-scientific) · [`maximus-replit-handoff-pro`](./skills/maximus-replit-handoff-pro) · [`maximus-platform-baseline`](./skills/maximus-platform-baseline) — launch floor for AI-built web platforms: env vars, edge and TLS, security headers, real 404s, SEO-friendly URLs, notifications, footer and legal, monitoring, with a read-only probe.
@@ -130,7 +131,7 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 **Private securities pack (1, opt-in)** — see [`packs/privsec/`](./packs/privsec)
 - [`find-shareholders`](./packs/privsec/skills/find-shareholders) — given a company, find its shareholders and investors from public funding data, enrich contacts, and queue personalized outreach for human approval. Never sends on its own.
 
-**Total: 63 skills** — 47 core, 16 in opt-in packs.
+**Total: 64 skills** — 48 core, 16 in opt-in packs.
 
 **Incubator (experimental, opt-in, not counted)** — see [`packs/incubator/`](./packs/incubator). Up to two machine-drafted skills a week (Wednesdays) from current AI trends, auto-merged into the incubator only, following [`SCOUT.md`](./packs/incubator/SCOUT.md). Nothing reaches core without a human-reviewed promotion PR.
 
@@ -182,6 +183,7 @@ The live site at [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com
 
 ### Blog
 
+- [Maximus grows to 64 — a procedure for problems nobody has solved yet](./blog/2026-12-25-problem-solving.md) (2026-12-25)
 - [Maximus grows to 62 — a launch floor for AI-built platforms](./blog/2026-12-12-platform-baseline.md) (2026-12-12)
 - [Maximus grows to 61 — sandboxes and decision models join core](./blog/2026-12-03-sandbox-and-decision-models.md) (2026-12-03)
 - [Maximus grows to 59 — the first two incubator promotions](./blog/2026-11-30-first-incubator-promotions.md) (2026-11-30)
