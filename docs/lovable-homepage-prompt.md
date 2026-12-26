@@ -5,8 +5,8 @@ its blocks into Lovable.
 
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
-**Total skills:** 64 across 4 pillars + 4 opt-in packs (48 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 5 in `packs/film/`, 1 in `packs/privsec/`)
-**Last updated:** 2026-12-25
+**Total skills:** 65 across 4 pillars + 4 opt-in packs (48 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 6 in `packs/film/`, 1 in `packs/privsec/`)
+**Last updated:** 2026-12-26
 
 ## How to use this file
 
@@ -30,22 +30,22 @@ file.
 ## Block 1 — homepage
 
 ```
-Update the MaximusAI homepage to feature the full 64-skill Maximus suite across
+Update the MaximusAI homepage to feature the full 65-skill Maximus suite across
 4 pillars and 4 opt-in packs. Match the existing visual language exactly — do
 not redesign, do not introduce new fonts, colors, gradients, or layouts. This
 prompt describes the desired end state of the page; bring the page to it.
 
 ## Counts, headline, and SEO
 
-- Suite headline: "64 skills. 4 pillars. 4 packs. One workhorse."
+- Suite headline: "65 skills. 4 pillars. 4 packs. One workhorse."
 - Subhead: "Each skill is a self-contained instruction set an AI agent loads on
   demand. No dead weight, no hand-waving. Built for engineers, founders,
   scientists, and working filmmakers."
-- Update every hero, nav, badge, and footer instance of the skill count to 64. The
-  current page reads 59, which is out of date; the correct number is 64.
-- Title tag and Open Graph title: "MaximusAI — 64 skills for AI-native engineers
+- Update every hero, nav, badge, and footer instance of the skill count to 65. The
+  current page reads 59, which is out of date; the correct number is 65.
+- Title tag and Open Graph title: "MaximusAI — 65 skills for AI-native engineers
   and working filmmakers"
-- Meta and Open Graph description: "A suite of 64 AI agent skills across
+- Meta and Open Graph description: "A suite of 65 AI agent skills across
   engineering, AI, local models, research, people-finding, SEO, private
   securities, and feature-film production.
   Built for engineers, founders, scientists, and working filmmakers."
@@ -203,7 +203,7 @@ want them."
   MRTR, cache fields, header and error-code changes, dual-era rollout, two-era
   tests.
 
-## Film Pack (5 skills, opt-in)
+## Film Pack (6 skills, opt-in)
 
 Directly below the Dev Workflow Pack, same opt-in pack styling.
 
@@ -226,6 +226,10 @@ codes, DCP, Rec.709/ACES."
 - maximus-filmhub-delivery — Prepare, validate, and troubleshoot feature-film
   delivery masters. FFprobe-first, remux-don't-re-encode, attached-thumbnail
   cleanup, WSP/OBA compliance flag.
+- mtt-filmmaking — Direct a film from treatment to delivery with AI-assisted
+  production: production record, sequence breakdowns, plate-anchored shot
+  briefs and prompts, sound as a production asset, tool choice per shot, take
+  tracking and handoffs. Film-specific rules live in per-project profiles.
 
 ## Private Securities Pack (1 skill, opt-in)
 
@@ -249,7 +253,7 @@ the existing muted body-text style, visually quieter than the pack sections.
 
 Heading: "Incubator — experimental"
 Text: "Machine-drafted skills from a weekly scout that tracks what is trending
-in AI. Off by default and not counted in the 64.
+in AI. Off by default and not counted in the 65.
 Treat them as drafts: nothing reaches the core suite without a human-reviewed
 promotion PR."
 Link: "Browse the incubator" →
@@ -553,13 +557,13 @@ contrast and keyboard navigation.
 
 ## After pasting — verify
 
-1. Headline reads 64; no stray older count (including 63, 62, 61, 59, 57, or 55) outside blog excerpts.
+1. Headline reads 65; no stray older count (including 63, 62, 61, 59, 57, or 55) outside blog excerpts.
 2. Pillar 1 shows 2 cards, Pillar 2 shows 11 cards, Pillar 3 shows 25 cards, Pillar 4 shows 10, the Dev Workflow Pack shows 3.
 3. Exactly five NEW badges on the whole page.
 4. All four pack sections use the same opt-in styling, not a new design.
 5. `/blog` lists thirteen posts and every post route renders.
 6. The incubator appears only as a short text note below the Private
-   Securities Pack, with no skill cards, and every count still reads 64.
+   Securities Pack, with no skill cards, and every count still reads 65.
 7. A Portfolio section titled "Built by Macro Tech Titan" sits above the
    "Try the workhorse." CTA with eight panels in the listed order. Each primary
    button opens its product site; only WindowZen and DevOS show "View source".
@@ -579,7 +583,8 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
-| 2026-12-25 | 64 | `maximus-problem-solving` (Pillar 1 → 2); fifth NEW badge; blog post #13. Includes the unpasted 61, 62 and 63 releases, so one paste of both blocks brings the site current. | pending |
+| 2026-12-26 | 65 | `mtt-filmmaking` (Film Pack → 6); NEW badges unchanged; no blog post. Counts in this file and the README are now written by `scripts/sync_counts.py`. | pending |
+| 2026-12-25 | 64 | `maximus-problem-solving` (Pillar 1 → 2); fifth NEW badge; blog post #13. Includes the unpasted 61, 62 and 63 releases, so one paste of both blocks brings the site current. | accepted into Lovable main 2026-12-26 (draft `drft_01mas6nstke82szmazddedjv4c`); not yet published |
 | 2026-12-25 | 63 | `mtt-build-right` (Dev Workflow Pack → 3); fourth NEW badge; no blog post. Includes the unpasted 61 and 62 releases. | pending |
 | 2026-12-25 | 62 | `maximus-platform-baseline` (Pillar 2 → 11); NEW badges on the two 2026-12-03 promotions plus this one, since none has reached the site; blog post #12. Includes the unpasted 61 release. | pending |
 | 2026-12-03 | 61 | Incubator promotions: `maximus-coding-agent-sandbox` and `maximus-local-decision-models` (Pillar 3 → 25); NEW badges moved to those two; blog post #11. | pending |
