@@ -562,7 +562,7 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
-| 2026-12-12 | 62 | `maximus-platform-baseline` (Pillar 2 → 11); NEW badges on the two 2026-12-03 promotions plus this one, since none has reached the site; blog post #12. Includes the unpasted 61 release. | pending |
+| 2026-12-25 | 62 | `maximus-platform-baseline` (Pillar 2 → 11); NEW badges on the two 2026-12-03 promotions plus this one, since none has reached the site; blog post #12. Includes the unpasted 61 release. | pending |
 | 2026-12-03 | 61 | Incubator promotions: `maximus-coding-agent-sandbox` and `maximus-local-decision-models` (Pillar 3 → 25); NEW badges moved to those two; blog post #11. | pending |
 | 2026-12-13 | 59 | Portfolio section: eight Macro Tech Titan product CTA panels and an open-source link line; "Portfolio" nav link; verify check #7 | yes — confirmed 2026-12-25 (raw HTML: "Built by Macro Tech Titan", `id="portfolio"`) |
 | 2026-11-30 | 59 | First incubator promotions: `maximus-agent-access-review` (Pillar 3 → 23), `maximus-mcp-stateless-migration` (Dev Workflow Pack → 2); NEW badges moved to those two; blog post #10 | homepage yes — confirmed 2026-12-25 (raw HTML); blog block no — `/blog` does not list post #10 |
