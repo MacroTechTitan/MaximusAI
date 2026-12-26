@@ -1,0 +1,23 @@
+{
+  "providerId": "macrotechtitan.com",
+  "providerName": "Macro Tech Titan",
+  "serviceId": "titanshield-verify",
+  "serviceName": "TitanShield domain verification",
+  "version": 1,
+  "description": "Adds one TXT record on the apex proving the domain owner approved TitanShield verification. No other DNS records are changed.",
+  "variableDescription": "token: one-time verification token issued by TitanShield for this domain",
+  "syncBlock": false,
+  "sharedProviderName": false,
+  "hostRequired": false,
+  "syncPubKeyDomain": "dckey.macrotechtitan.com",
+  "syncRedirectDomain": "shield.macrotechtitan.com",
+  "records": [
+    {
+      "type": "TXT",
+      "host": "@",
+      "data": "titanshield-verify=%token%",
+      "ttl": 3600,
+      "txtConflictMatchingMode": "None"
+    }
+  ]
+}

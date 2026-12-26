@@ -135,6 +135,12 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 
 | Skill | What it does |
 |---|---|
+| [`maximus-agent-skill-vetting`](./packs/incubator/skills/maximus-agent-skill-vetting) | Vet third-party agent skills before install and on every change: run-this-script instructions, root agent files, vendored or unpinned deps, encoded payloads, pinned bundle hash |
+| [`maximus-agent-honeytoken-tripwires`](./packs/incubator/skills/maximus-agent-honeytoken-tripwires) | Plant honeytokens and decoy tools where agents must never go: per-session tokens, stop vs alert, clean-run false-alarm checks, rotation, self-DoS limits |
+| [`maximus-skill-regression-eval`](./packs/incubator/skills/maximus-skill-regression-eval) | Regression-test agent skills when the skill, model, harness, or tool API changes: trigger and near-miss cases, baseline arm, process checks, repeated runs, promote gate |
+| [`maximus-agent-test-verification`](./packs/incubator/skills/maximus-agent-test-verification) | Check whether agent-written tests verify anything: hidden acceptance tests, mutation gates instead of coverage, assertion-strength scans, held-out repair loops |
+| [`maximus-agent-failure-trace-review`](./packs/incubator/skills/maximus-agent-failure-trace-review) | Review failed agent runs from traces: harness check, origin, abandonment and visibility steps, ignored evidence, failure residue, matching control |
+| [`maximus-inference-server-exposure-check`](./packs/incubator/skills/maximus-inference-server-exposure-check) | Audit self-hosted Ollama, vLLM, and LiteLLM servers as a scanner sees them: open routes, management routes, auth in front, outbound reach, patch level |
 | [`maximus-agent-review-queue`](./packs/incubator/skills/maximus-agent-review-queue) | Keep review from becoming the bottleneck with agent PRs: queue metrics by author type, in-flight caps, evidence before review, wider approval paths |
 | [`maximus-mcp-server-exposure-check`](./packs/incubator/skills/maximus-mcp-server-exposure-check) | Audit an MCP server you run as an anonymous client sees it: open tool lists, sign-in metadata, token audience, SDK fixes, honest tool metadata |
 | [`maximus-agent-safe-write-tools`](./packs/incubator/skills/maximus-agent-safe-write-tools) | Lookup and write tools that cannot quietly act on the wrong record: list competing matches, require a user-supplied key, test with duplicates |
@@ -151,6 +157,23 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 | [`maximus-llm-trading-backtest-audit`](./packs/incubator/skills/maximus-llm-trading-backtest-audit) | Audit an LLM trading-agent backtest: point-in-time inputs, measured model memory, blind and named runs, alpha versus beta, baselines, seeds, costs |
 
 **Running on a local model?** Read [`maximus-openclaw-local`](./skills/maximus-openclaw-local) first. Maximus injects about 8,000 tokens per run, and Ollama's default context on most consumer machines is 4,096, so the prompt gets silently truncated unless you set the context explicitly.
+
+### Portfolio
+
+Maximus is built by [Macro Tech Titan](https://macrotechtitan.com), and the same team ships these products. Details, status and the source of each claim are in [`docs/portfolio.md`](./docs/portfolio.md).
+
+| Product | What it does |
+|---|---|
+| [OptimaQuant](https://optimaquant.com) | Trading signal marketplace plus Earnings Radar |
+| [Deal Match AI](https://dealmatch.macrotechtitan.com) | AI-assisted deal flow and investor matching, with prospect-discovery agents |
+| [TitanShield](https://shield.macrotechtitan.com) | Free cybersecurity audit: live threat intel and a local Claude Code self-audit kit |
+| [WindowZen Optimizer](https://windowzen.macrotechtitan.com) | Free, code-signed Windows cleanup, including AI and dev caches ([source](https://github.com/MacroTechTitan/WindowZenOptimization)) |
+| [TelePath OS](https://telepath-os.com) | Encrypted messaging and file exchange built for an agentic world (beta) |
+| [ExoTrade](https://exotrade.org) | Technology exchange for traders, researchers and investors (Phase 1 applications) |
+| [DevOS](https://devos.macrotechtitan.com) | Product interview to scored architecture, blueprint and Decision Ledger ([docs](https://github.com/MacroTechTitan/devos-docs)) |
+| [Anything](https://anything.macrotechtitan.com) | Physical product ideas to design, print, marketplace and retail |
+
+Open source: [AI-Connect](https://github.com/MacroTechTitan/AI-Connect) (MIT) · [disclosure-ark](https://github.com/MacroTechTitan/disclosure-ark) (AGPL-3.0) · [OmniLang](https://github.com/MacroTechTitan/OmniLang) · [more](./docs/portfolio.md#open-source-from-macro-tech-titan).
 
 ### Homepage sync
 
@@ -219,6 +242,32 @@ npm run dev
 
 See each agent's own README for details.
 
+## Packages (shared code)
+
+Framework-agnostic libraries that MTT platforms import instead of
+re-implementing. The design and rules for each live in
+[DevOS](https://docs.devos.macrotechtitan.com); the code lives here.
+
+| Package | Description | Spec |
+|---|---|---|
+| [`domain-verification`](./packages/domain-verification) | Domain ownership verification: DNS TXT, `.well-known` file, DNS provider detection, SSRF-guarded fetch, Domain Connect discovery and signed apply URLs. | [Domain Ownership Verification](https://docs.devos.macrotechtitan.com/architecture/domain-verification) |
+
+```bash
+cd packages/domain-verification && npm install && npm test
+```
+
+## Free tools
+
+Standalone apps anyone can install, free and ungated.
+
+| Tool | What it is | Pattern |
+|---|---|---|
+| [Maximus PDF](./pdf) | A simple PDF viewer that prints. Installable web app and Chrome extension from one codebase; files never leave the device. | [Multi-Shell Distribution](https://docs.devos.macrotechtitan.com/architecture/multi-shell-distribution) |
+
+```bash
+cd pdf && npm install && npm run test:e2e
+```
+
 ---
 
 ## Why it's free — honestly
@@ -242,8 +291,11 @@ MaximusAI/
 ├── config/        example OpenClaw config
 ├── install.sh     symlinks the kit into ~/.openclaw/workspace
 ├── CLAUDE.md      build brief for agent-driven development
-└── agents/        standalone deployable agent apps
-    └── <name>/    self-contained project (client + server)
+├── agents/        standalone deployable agent apps
+│   └── <name>/    self-contained project (client + server)
+├── packages/      framework-agnostic shared libraries (TypeScript)
+│   └── <name>/    one package per reusable pattern
+└── pdf/           Maximus PDF — free PDF viewer (web app + Chrome extension)
 ```
 
 The workhorse **core is generic** — it knows nothing about any specific project.

@@ -1,0 +1,24 @@
+{"case": "q1", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-a", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": false}}
+{"case": "q1", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": false}}
+{"case": "q1", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "baseline", "outcome": true, "process": {"tool_used:query": true}}
+{"case": "q1", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": true, "order:load<query": true}}
+{"case": "q2", "model": "model-b", "arm": "candidate", "outcome": true, "process": {"tool_used:query": false}}

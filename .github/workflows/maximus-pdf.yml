@@ -1,0 +1,28 @@
+name: Maximus PDF
+on:
+  push:
+    branches: [main]
+    paths: ["pdf/**", ".github/workflows/maximus-pdf.yml"]
+  pull_request:
+    paths: ["pdf/**", ".github/workflows/maximus-pdf.yml"]
+defaults:
+  run:
+    working-directory: pdf
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pdf/package-lock.json
+      - run: npm ci
+      - run: sudo apt-get update && sudo apt-get install -y qpdf
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maximus-pdf-chrome
+          path: pdf/release/*.zip
