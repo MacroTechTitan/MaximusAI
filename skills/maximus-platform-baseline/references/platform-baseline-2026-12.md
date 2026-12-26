@@ -1,0 +1,18 @@
+# Platform baseline — facts and sources (pulled 2026-12-12)
+
+| Fact | Source |
+|---|---|
+| Vercel has Production, Preview, Development, and custom environments; Preview variables can be branch-specific; changes apply only to new deployments, so redeploy after editing; 64 KB total per deployment for Node.js, Python, Ruby, and Go, and 5 KB per variable on the edge runtime; variables are Config or Secret | https://vercel.com/docs/environment-variables |
+| Vite exposes only `VITE_`-prefixed variables to client code, bundled at build time; do not put API keys in `VITE_*`; use a backend or serverless/edge function for secrets | https://vite.dev/guide/env-and-mode |
+| Render environment groups share variables and secret files across services; a service-level variable always overrides a group value; precedence between groups is not guaranteed; editing a group redeploys every linked service with autodeploy on | https://render.com/docs/configure-environment-variables |
+| Cloudflare SSL modes: Off, Flexible (origin hop unencrypted), Full (origin certificate not validated), Full (strict) (validated), Strict (SSL-Only Origin Pull); Cloudflare recommends Full or Full (strict) | https://developers.cloudflare.com/ssl/origin-configuration/ssl-modes/ |
+| Cloudflare Turnstile is a CAPTCHA alternative that can be embedded without routing traffic through Cloudflare; widget types Managed, Non-interactive, Invisible | https://developers.cloudflare.com/turnstile/ |
+| Lovable security: automatic checks run before publishing (database security, MCP servers offered without sign-in, vulnerable packages); advanced checks read code across seven categories; findings rated Critical, Warning, Info; admins can block publishing with critical issues | https://docs.lovable.dev/features/security |
+| RFC 9116: `security.txt` must be at `/.well-known/security.txt`; `Contact` and `Expires` required, `Expires` recommended under a year out; the file covers only the host it was fetched from, not subdomains | https://www.rfc-editor.org/rfc/rfc9116 |
+| Google URL structure: readable words, hyphens not underscores, URLs are case-sensitive, few parameters, no fragments to change content (use the History API) | https://developers.google.com/search/docs/crawling-indexing/url-structure |
+| Google JavaScript SEO: use meaningful status codes (404 not found, 401 behind login); in SPAs avoid soft 404s by redirecting to a URL that returns 404 or adding `noindex` to error pages; server-side rendering or prerendering helps since not all bots run JavaScript | https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics |
+| Core Web Vitals "good": LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile, mobile and desktop separately | https://web.dev/articles/vitals |
+| Gmail sender rules: all senders need SPF or DKIM, valid PTR, TLS, spam rate under 0.3%; senders of 5,000 or more messages a day need SPF, DKIM, and DMARC (policy may be `none`) with From alignment, plus one-click unsubscribe (`List-Unsubscribe` and `List-Unsubscribe-Post`) and a visible unsubscribe link for marketing mail | https://support.google.com/a/answer/81126 |
+| Local check 2026-12-12: `examples/platform_baseline_check.py` against `examples/mock_site.py` gave 0 FAIL and exit 0 in `good` mode, 12 FAIL and exit 1 in `bad` mode (soft 404, missing headers, robots and sitemap served as HTML), and exit 2 on a closed port. Also run read-only against five production sites the maintainer operates; results kept out of the repo | local run |
+
+Volatile: host limits, product security features, and sender rules change. Re-pull before quoting.
