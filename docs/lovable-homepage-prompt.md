@@ -6,7 +6,7 @@ its blocks into Lovable.
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
 **Total skills:** 67 across 4 pillars + 4 opt-in packs (50 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 6 in `packs/film/`, 1 in `packs/privsec/`)
-**Last updated:** 2026-12-26
+**Last updated:** 2026-12-27
 
 ## How to use this file
 
@@ -271,28 +271,31 @@ Portfolio section with anchor id `portfolio`. It is not a skill pack: no skill
 counts, no NEW badges, and it does not change any skill number on the page.
 
 Section heading: "Built by Macro Tech Titan"
-Section subhead: "The team behind Maximus ships these products. Each one is
-live on its own site."
+Section subhead: "Products we ship. The ones marked Built with Maximus run on
+the free engine: the products charge for the use case, the engine underneath
+stays free."
+
+This is the page's only product section. Do not add a separate "Built on
+Maximus" section or an "…and more" card. Panels marked **[Built with Maximus]**
+below carry a small "Built with Maximus" badge; no other panel does. The live
+stats window shows "Built with Maximus" with the number of badged panels (7),
+sub-label "products in production", computed from this list.
 
 Render each product below as its own CTA panel, in this order. Two panels per
 row on desktop, one per row on mobile, with equal heights in a row. Reuse the
 existing card or CTA panel styling; no new colors, fonts or gradients. Each
 panel shows, top to bottom: product name, a small status chip, the tagline in
-bold, the body, a short "Where AI fits" line in muted text, then the buttons.
+bold, the badge where marked, the body, a short "Where AI fits" line in muted
+text, then the buttons. Omit any part not given below.
 Primary button opens the site in a new tab. Show a secondary "View source"
 button only where one is listed below. Use the exact text given; do not add
 features, metrics, testimonials or AI claims that are not written here.
 
-1. OptimaQuant — chip "Live · Free account"
-   Tagline: "Real trading signals, free to follow."
-   Body: "A marketplace for free and paid trading signal programs, delivered by
-   email and in-platform, plus Earnings Radar: an upcoming-earnings calendar
-   with countdowns, a watchlist and a weekly digest."
-   Where AI fits: "AI is a tool we use, not the product. AI strategy-drafting
-   tools are in development."
-   Button: "Create free account" → https://optimaquant.com
+1. AI Connect **[Built with Maximus]** — chip "Live"
+   Tagline: "Build-and-ship orchestration and DevOps platform."
+   Button: "Visit site" → https://aiconnect.macrotechtitan.com
 
-2. Deal Match AI — chip "Live · Request access"
+2. Deal Match AI **[Built with Maximus]** — chip "Live · Request access"
    Tagline: "AI-powered deal flow and investor matching."
    Body: "Organize deal flow, qualify fit and surface the strongest investor or
    buyer matches, with multi-provider contact enrichment, built-in SEC data and
@@ -302,7 +305,37 @@ features, metrics, testimonials or AI claims that are not written here.
    human judgment kept in the loop."
    Button: "Get access" → https://dealmatch.macrotechtitan.com
 
-3. TitanShield — chip "Free"
+
+3. OptimaQuant **[Built with Maximus]** — chip "Live · Free account"
+   Tagline: "Real trading signals, free to follow."
+   Body: "A marketplace for free and paid trading signal programs, delivered by
+   email and in-platform, plus Earnings Radar: an upcoming-earnings calendar
+   with countdowns, a watchlist and a weekly digest."
+   Button: "Create free account" → https://optimaquant.com
+
+
+4. Maximus Content Engine AI **[Built with Maximus]** — chip "Live"
+   Tagline: "Generate, schedule, and ship content at scale — powered by the
+   engine."
+   Button: "Visit site" → https://maximuscontent.macrotechtitan.com
+
+5. FilmStack **[Built with Maximus]** — chip "Live"
+   Tagline: "Production tooling for working filmmakers — scheduling, budgets,
+   and delivery, powered by the engine."
+   Button: "Visit site" → https://filmstack.ai
+
+6. DevOS **[Built with Maximus]** — chip "Preview"
+   Tagline: "Build better software before you write code."
+   Body: "A guided product interview becomes a scored architecture, a full
+   blueprint and a permanent Decision Ledger of every choice and reason. Checks
+   and review gate every change before it merges."
+   Where AI fits: "AI connects. DevOS governs. Claude, Codex and future agents
+   each get bounded work behind one adapter."
+   Buttons: "Visit site" → https://devos.macrotechtitan.com and
+   "View source" → https://github.com/MacroTechTitan/devos-docs
+
+
+7. TitanShield **[Built with Maximus]** — chip "Free"
    Tagline: "Free cybersecurity audit and implementation."
    Body: "Live threat intelligence from CISA KEV, FIRST EPSS and abuse.ch,
    plain-English explanations of scan findings, free website monitoring and
@@ -311,7 +344,8 @@ features, metrics, testimonials or AI claims that are not written here.
    that proposes fixes as pull requests you review. Coming soon."
    Button: "Run a free audit" → https://shield.macrotechtitan.com
 
-4. WindowZen Optimizer — chip "Free · Windows"
+
+8. WindowZen Optimizer — chip "Free · Windows"
    Tagline: "Clean, reclaim and secure your Windows PC."
    Body: "A free, code-signed desktop app: deep clean, large and duplicate
    files, a reversible startup manager and a read-only security report. Every
@@ -321,7 +355,8 @@ features, metrics, testimonials or AI claims that are not written here.
    Buttons: "Download free" → https://windowzen.macrotechtitan.com and
    "View source" → https://github.com/MacroTechTitan/WindowZenOptimization
 
-5. TelePath OS — chip "Beta · Free"
+
+9. TelePath OS — chip "Beta · Free"
    Tagline: "Private communication built for an AI-first world."
    Body: "End-to-end encrypted messaging, encrypted file exchange and group
    chat, a free @username, and multi-device sign-in with device revocation."
@@ -329,7 +364,8 @@ features, metrics, testimonials or AI claims that are not written here.
    collaboration is coming next."
    Button: "Sign up free" → https://telepath-os.com
 
-6. ExoTrade — chip "Beta · Phase 1"
+
+10. ExoTrade — chip "Beta · Phase 1"
    Tagline: "Build opportunities beyond familiar boundaries."
    Body: "A technology exchange where traders, researchers and investors create
    projects and contribute capital, technology and research, operated through
@@ -338,17 +374,8 @@ features, metrics, testimonials or AI claims that are not written here.
    Where AI fits: omit this line for ExoTrade.
    Button: "Submit interest" → https://exotrade.org
 
-7. DevOS — chip "Preview"
-   Tagline: "Build better software before you write code."
-   Body: "A guided product interview becomes a scored architecture, a full
-   blueprint and a permanent Decision Ledger of every choice and reason. Checks
-   and review gate every change before it merges."
-   Where AI fits: "AI connects. DevOS governs. Claude, Codex and future agents
-   each get bounded work behind one adapter."
-   Buttons: "See the live demo" → https://devos.macrotechtitan.com and
-   "View source" → https://github.com/MacroTechTitan/devos-docs
 
-8. Anything — chip "Live"
+11. Anything — chip "Live"
    Tagline: "Build anything. From idea to market."
    Body: "Turn physical product ideas into designs, prototypes, 3D prints,
    products and retail opportunities, with verified experts, a print network,
@@ -357,7 +384,7 @@ features, metrics, testimonials or AI claims that are not written here.
    printable design brief."
    Button: "Build anything" → https://anything.macrotechtitan.com
 
-Below the eight panels, one muted line of links:
+Below the eleven panels, one muted line of links:
 "Open source from Macro Tech Titan:" AI-Connect →
 https://github.com/MacroTechTitan/AI-Connect · disclosure-ark →
 https://github.com/MacroTechTitan/disclosure-ark · OmniLang →
@@ -585,6 +612,7 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
+| 2026-12-27 | 67 | Portfolio merged into one section (11 panels, 7 Built with Maximus badges, stats window count); share image `og-image-v2.jpg` (1536×1024) with single og/twitter tags; opening de-duplicated. Pasted directly as an edit, not via Block 1. | accepted into Lovable main 2026-12-28 (draft `drft_01max9d3zxfgr98x3fzx1qe5z4`); publish pending |
 | 2026-12-26 | 67 | `maximus-secret-leak-response` and `maximus-performance-tuning` (Pillar 2 → 13); NEW badges move to these two from the 2026-12-03 promotions; no blog post. Includes the unpublished 64 and 65 releases. | pending |
 | 2026-12-26 | 65 | `mtt-filmmaking` (Film Pack → 6); NEW badges unchanged; no blog post. Counts in this file and the README are now written by `scripts/sync_counts.py`. | pending |
 | 2026-12-25 | 64 | `maximus-problem-solving` (Pillar 1 → 2); fifth NEW badge; blog post #13. Includes the unpasted 61, 62 and 63 releases, so one paste of both blocks brings the site current. | accepted into Lovable main 2026-12-26 (draft `drft_01mas6nstke82szmazddedjv4c`); not yet published |
