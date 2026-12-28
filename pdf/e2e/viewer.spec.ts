@@ -14,8 +14,12 @@ async function opened(page: Page) {
   await expect(page.locator(".pdfViewer .page").first().locator("canvas")).toBeVisible();
 }
 
-test.beforeEach(({ page }) => {
+test.beforeEach(async ({ page }) => {
   const errors: string[] = [];
+  // Every flow must work inside the page's own Content-Security-Policy.
+  page.on("console", (m) => {
+    if (/Content Security Policy/i.test(m.text())) errors.push(m.text());
+  });
   page.on("pageerror", (e) => errors.push(e.message));
   (page as unknown as { __errors: string[] }).__errors = errors;
 });
@@ -128,6 +132,47 @@ test("a file that isn't a valid PDF shows an error and keeps the empty state", a
   await open(page, "not-a-pdf.pdf");
   await expect(page.getByRole("status")).toContainText("not-a-pdf.pdf isn't a valid PDF.");
   await expect(page.getByRole("heading", { name: "Open a PDF" })).toBeVisible();
+});
+
+test("JavaScript inside a PDF doesn't run", async ({ page }) => {
+  const dialogs: string[] = [];
+  page.on("dialog", (d) => {
+    dialogs.push(d.message());
+    void d.dismiss();
+  });
+  await open(page, "scripted.pdf");
+  await opened(page);
+  const field = page.locator(".annotationLayer input").first();
+  await field.click();
+  await field.pressSequentially("abc");
+  await expect(field).toHaveValue("abc");
+  expect(await page.evaluate(() => "__pdfScriptRan" in globalThis)).toBe(false);
+  expect(dialogs).toEqual([]);
+});
+
+test("the page's CSP blocks injected script", async ({ page }) => {
+  await page.goto("/");
+  const result = await page.evaluate(async () => {
+    const w = window as unknown as { __injected?: boolean };
+    const s = document.createElement("script");
+    s.textContent = "window.__injected = true";
+    document.body.append(s);
+    // From a timer, because code DevTools evaluates directly may bypass the CSP.
+    const evalBlocked = await new Promise<boolean>((resolve) =>
+      setTimeout(() => {
+        try {
+          new Function("return 1")();
+          resolve(false);
+        } catch {
+          resolve(true);
+        }
+      }),
+    );
+    return { inlineRan: w.__injected === true, evalBlocked };
+  });
+  expect(result).toEqual({ inlineRan: false, evalBlocked: true });
+  // The two blocked attempts above are the point of this test.
+  (page as unknown as { __errors: string[] }).__errors.length = 0;
 });
 
 test("password-protected PDF: wrong password, then right one", async ({ page }) => {
