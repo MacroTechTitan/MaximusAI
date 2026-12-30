@@ -1,0 +1,9 @@
+{
+  "apps": {
+    "Calculator": "free",
+    "Mail": "ask",
+    "Terminal": "ask",
+    "Notes": "view"
+  },
+  "shells": ["Terminal"]
+}
