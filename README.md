@@ -177,6 +177,8 @@ The kit ships with skills organized by pillar. Each is a self-contained folder u
 
 | Skill | What it does |
 |---|---|
+| [`maximus-agent-interrupted-calls`](./packs/incubator/skills/maximus-agent-interrupted-calls) | Stop agents from repeating a call cut off by a timeout, crash, or user stop: log before dispatch, report unknown outcomes, check state before retry, fault tests |
+| [`maximus-desktop-agent-guardrails`](./packs/incubator/skills/maximus-desktop-agent-guardrails) | Set limits for agents that use your screen, mouse, and keyboard: separate account, approved apps, fresh-screen checks, one-time approvals, proof of completion |
 | [`maximus-agent-skill-vetting`](./packs/incubator/skills/maximus-agent-skill-vetting) | Vet third-party agent skills before install and on every change: run-this-script instructions, root agent files, vendored or unpinned deps, encoded payloads, pinned bundle hash |
 | [`maximus-agent-honeytoken-tripwires`](./packs/incubator/skills/maximus-agent-honeytoken-tripwires) | Plant honeytokens and decoy tools where agents must never go: per-session tokens, stop vs alert, clean-run false-alarm checks, rotation, self-DoS limits |
 | [`maximus-skill-regression-eval`](./packs/incubator/skills/maximus-skill-regression-eval) | Regression-test agent skills when the skill, model, harness, or tool API changes: trigger and near-miss cases, baseline arm, process checks, repeated runs, promote gate |
