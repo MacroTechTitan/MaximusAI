@@ -6,7 +6,7 @@ its blocks into Lovable.
 **Live site:** [maximus.macrotechtitan.com](https://maximus.macrotechtitan.com) (Lovable-managed)
 **Repo source of truth:** [MacroTechTitan/MaximusAI](https://github.com/MacroTechTitan/MaximusAI)
 **Total skills:** 67 across 4 pillars + 4 opt-in packs (50 in `skills/`, 7 in `packs/ai-seo/`, 3 in `packs/devops/`, 6 in `packs/film/`, 1 in `packs/privsec/`)
-**Last updated:** 2026-12-27
+**Last updated:** 2027-01-01
 
 ## How to use this file
 
@@ -264,9 +264,48 @@ https://github.com/MacroTechTitan/MaximusAI/tree/main/packs/incubator
 Do not list individual incubator skills on the page. They change weekly
 and are retired after 60 days if not promoted.
 
+## Frontend design toolkit (third-party, not counted)
+
+Directly below the Incubator note, add a section with anchor id `toolkit`. It
+is not a skill pack: no skill counts, no NEW badges, no "Built with Maximus"
+badges, and it does not change any number on the page. No nav link.
+
+Eyebrow: "The Toolkit"
+Heading: "Frontend design toolkit"
+Subhead: "Ten open-source tools that give your coding agent a frontend team:
+design direction, UI systems, components, references and implementation. Made
+by their authors, not by us. Maximus lists them, pinned to the version we
+checked, and never bundles them."
+
+Ten cards in this order, 2 columns on desktop, 1 on mobile, same style as the
+skill cards. Each card: name, kind chip, license line, the one-line text, a
+"Needs:" line when given, and "View on GitHub →" to https://github.com/<repo>.
+Source of truth: `config/toolkit/frontend-design.json`.
+
+| # | Name | Repo | Kind | License | Text | Needs |
+|---|---|---|---|---|---|---|
+| 1 | Superdesign Skill | superdesigndev/superdesign-skill | Skill | MIT | Design direction, a design system, and UI, slide and graphic drafts on a canvas. | a superdesign.dev account |
+| 2 | Agentic Design | Hyper-AI-Lab/agentic-design | Skill | Apache-2.0 | A design thesis built in your existing stack, plus an evidence-based UI review. | — |
+| 3 | Better Design | marvkr/better-design | Skill + MCP | MIT | Design systems, tokens, component code, icons and review rules for your agent. | Free better-design.com key |
+| 4 | Better React Web UI | aladicf/better-react-web-ui | Skills | Custom share-alike | React + Tailwind directions, critique, typography, spacing and polish. | — |
+| 5 | Scroll World | oso95/scroll-world | Skill | MIT | Cinematic scroll-through 3D landing pages from generated video. | Paid video credits (Monid or Higgsfield) |
+| 6 | Sharp Design | ostaver/Sharp-Design | Skills | MIT | Eleven distinct design languages for original, professional sites. | — |
+| 7 | Frontend Inspo MCP | notsointresting/frontend-inspo-mcp | MCP server | MIT | Search 89 sources for real component code, tokens and design references. | — |
+| 8 | Screenshot to Code | abi/screenshot-to-code | Self-hosted app | MIT | Screenshots, mockups and Figma exports into working frontend code. | Your own model API key |
+| 9 | Web Element Repositories | ZenithFr/web-element-repositories | Catalog | MIT | 422 curated sites for components, icons, animations and inspiration. | — |
+| 10 | Universal UI Skills | thakur698/universal-ui-skills | Skills | MIT | 26 skills: design direction, motion, responsive layout and visual QA. | — |
+
+Below the grid, one muted line: "Install commands, pinned versions and the
+rules for using them:" with a link "config/toolkit on GitHub" →
+https://github.com/MacroTechTitan/MaximusAI/tree/main/config/toolkit
+
+No star counts, ratings or other figures beyond the ones in the table. When an
+entry is added to or removed from the registry, update this table in the same
+plumbing PR.
+
 ## Portfolio — Built by Macro Tech Titan
 
-Directly below the Incubator note and above the "Try the workhorse." CTA, add a
+Directly below the Frontend design toolkit and above the "Try the workhorse." CTA, add a
 Portfolio section with anchor id `portfolio`. It is not a skill pack: no skill
 counts, no NEW badges, and it does not change any skill number on the page.
 
@@ -597,6 +636,9 @@ contrast and keyboard navigation.
    "Try the workhorse." CTA with eight panels in the listed order. Each primary
    button opens its product site; only WindowZen and DevOS show "View source".
    "Portfolio" in the nav scrolls to it.
+8. A "Frontend design toolkit" section (id `toolkit`) sits between the
+   incubator note and the Portfolio, with ten cards in the listed order, each
+   linking to its GitHub repo, no Built with Maximus badges, and no nav link.
 
 Check the raw HTML, not only a fetch or preview service. On 2026-09-30 a fetch
 service returned a stale 42-skill copy while the live HTML was already current.
@@ -612,7 +654,8 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
-| 2026-12-27 | 67 | Portfolio merged into one section (11 panels, 7 Built with Maximus badges, stats window count); share image `og-image-v2.jpg` (1536×1024) with single og/twitter tags; opening de-duplicated. Pasted directly as an edit, not via Block 1. | accepted into Lovable main 2026-12-28 (draft `drft_01max9d3zxfgr98x3fzx1qe5z4`); publish pending |
+| 2027-01-01 | 67 | Frontend design toolkit section: ten third-party cards from `config/toolkit/frontend-design.json`, placed between the incubator note and the Portfolio; verify check #8. Pasted directly as an edit, not via Block 1. | yes — published 2027-01-01 (commit `7f0f64d`), confirmed live: 10 cards under `#toolkit`, each linking to its repo |
+| 2026-12-27 | 67 | Portfolio merged into one section (11 panels, 7 Built with Maximus badges, stats window count); share image `og-image-v2.jpg` (1536×1024) with single og/twitter tags; opening de-duplicated. Pasted directly as an edit, not via Block 1. | yes — published 2026-12-31, confirmed live (og-image-v2.jpg loads; 11 panels, 7 badges) |
 | 2026-12-26 | 67 | `maximus-secret-leak-response` and `maximus-performance-tuning` (Pillar 2 → 13); NEW badges move to these two from the 2026-12-03 promotions; no blog post. Includes the unpublished 64 and 65 releases. | pending |
 | 2026-12-26 | 65 | `mtt-filmmaking` (Film Pack → 6); NEW badges unchanged; no blog post. Counts in this file and the README are now written by `scripts/sync_counts.py`. | pending |
 | 2026-12-25 | 64 | `maximus-problem-solving` (Pillar 1 → 2); fifth NEW badge; blog post #13. Includes the unpasted 61, 62 and 63 releases, so one paste of both blocks brings the site current. | accepted into Lovable main 2026-12-26 (draft `drft_01mas6nstke82szmazddedjv4c`); not yet published |
