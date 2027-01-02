@@ -654,7 +654,7 @@ Newest first. The blocks above always reflect the newest row.
 
 | Date | Total | Change | Pasted to site |
 |---|---|---|---|
-| 2027-01-01 | 67 | Frontend design toolkit section: ten third-party cards from `config/toolkit/frontend-design.json`, placed between the incubator note and the Portfolio; verify check #8. Pasted directly as an edit, not via Block 1. | pending |
+| 2027-01-01 | 67 | Frontend design toolkit section: ten third-party cards from `config/toolkit/frontend-design.json`, placed between the incubator note and the Portfolio; verify check #8. Pasted directly as an edit, not via Block 1. | yes — published 2027-01-01 (commit `7f0f64d`), confirmed live: 10 cards under `#toolkit`, each linking to its repo |
 | 2026-12-27 | 67 | Portfolio merged into one section (11 panels, 7 Built with Maximus badges, stats window count); share image `og-image-v2.jpg` (1536×1024) with single og/twitter tags; opening de-duplicated. Pasted directly as an edit, not via Block 1. | yes — published 2026-12-31, confirmed live (og-image-v2.jpg loads; 11 panels, 7 badges) |
 | 2026-12-26 | 67 | `maximus-secret-leak-response` and `maximus-performance-tuning` (Pillar 2 → 13); NEW badges move to these two from the 2026-12-03 promotions; no blog post. Includes the unpublished 64 and 65 releases. | pending |
 | 2026-12-26 | 65 | `mtt-filmmaking` (Film Pack → 6); NEW badges unchanged; no blog post. Counts in this file and the README are now written by `scripts/sync_counts.py`. | pending |
